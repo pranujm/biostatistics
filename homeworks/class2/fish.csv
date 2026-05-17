@@ -1,0 +1,4098 @@
+,date,gear,site,species,length_mm,weight_g,basin
+3531,7/24/2019,Fyke Net,Northwest Bay,Largemouth Bass,24,0.5,South
+3423,7/24/2019,Fyke Net,Bixby,Largemouth Bass,33,0.5,South
+3533,7/24/2019,Fyke Net,Northwest Bay,Largemouth Bass,39,0.5,South
+3598,7/25/2019,Fyke Net,Paradise Bay,Bluegill,39,0.5,Narrows
+3527,7/24/2019,Fyke Net,Northwest Bay,Largemouth Bass,40,0.5,South
+3534,7/24/2019,Fyke Net,Northwest Bay,Largemouth Bass,40,0.5,South
+3609,7/25/2019,Fyke Net,Paradise Bay,Bluegill,40,0.5,Narrows
+3334,7/24/2019,Fyke Net,English Brook,Juvenile Sunfish,43,0.5,South
+3367,7/24/2019,Fyke Net,Harris Bay,Yellow Perch,44,0.5,South
+3591,7/25/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,44,0.5,Narrows
+3594,7/25/2019,Fyke Net,Paradise Bay,Bluegill,45,0.5,Narrows
+3631,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,45,0.5,North
+3639,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,45,0.5,North
+3610,7/25/2019,Fyke Net,Paradise Bay,Bluegill,46,0.5,Narrows
+3752,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,46,0.5,North
+3590,7/25/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,47,0.5,Narrows
+3592,7/25/2019,Fyke Net,Paradise Bay,Bluegill,47,0.5,Narrows
+3746,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,47,0.5,North
+3830,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,47,0.5,North
+3358,7/24/2019,Fyke Net,Harris Bay,Juvenile Sunfish,48,0.5,South
+3593,7/25/2019,Fyke Net,Paradise Bay,Bluegill,49,0.5,Narrows
+3802,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,49,0.5,North
+3804,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,49,0.5,North
+3595,7/25/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,50,0.5,Narrows
+3632,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,50,0.5,North
+3640,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,50,0.5,North
+3733,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,50,0.5,North
+3773,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,50,0.5,North
+3777,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,50,0.5,North
+3818,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,50,0.5,North
+3337,7/24/2019,Fyke Net,English Brook,Juvenile Sunfish,51,0.5,South
+3599,7/25/2019,Fyke Net,Paradise Bay,Bluegill,52,0.5,Narrows
+3357,7/24/2019,Fyke Net,Harris Bay,Juvenile Sunfish,54,0.5,South
+3634,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,54,0.5,North
+3636,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,54,0.5,North
+3353,7/24/2019,Fyke Net,English Brook,Juvenile Sunfish,55,0.5,South
+3630,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,55,0.5,North
+3637,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,55,0.5,North
+3742,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,55,0.5,North
+3786,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,57,0.5,North
+3589,7/25/2019,Fyke Net,Paradise Bay,Bluegill,59,0.5,Narrows
+3588,7/25/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,61,0.5,Narrows
+3566,7/24/2019,Fyke Net,Northwest Bay,Juvenile Sunfish,63,0.5,South
+878,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,40,1,South
+2991,6/27/2019,Fyke Net,Northwest Bay,Juvenile Sunfish,40,1,South
+2987,6/27/2019,Fyke Net,Northwest Bay,Juvenile Sunfish,43,1,South
+2993,6/27/2019,Fyke Net,Northwest Bay,Shiner,43,1,South
+2985,6/27/2019,Fyke Net,Northwest Bay,Juvenile Sunfish,44,1,South
+3083,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,47,1,Narrows
+3320,7/24/2019,Fyke Net,English Brook,Juvenile Sunfish,47,1,South
+3329,7/24/2019,Fyke Net,English Brook,Juvenile Sunfish,57,1,South
+3330,7/24/2019,Fyke Net,English Brook,Juvenile Sunfish,60,1,South
+2976,6/27/2019,Fyke Net,Northwest Bay,Juvenile Sunfish,65,1,South
+879,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,30,2,South
+880,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,35,2,South
+885,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,37,2,South
+902,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,38,2,South
+881,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,40,2,South
+910,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,40,2,South
+887,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,41,2,South
+894,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,41,2,South
+915,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,41,2,South
+843,6/15/2016,Fyke Net,LG Area 46,Bluegill,44,2,South
+877,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,45,2,South
+1100,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,45,2,South
+1135,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,45,2,South
+891,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,46,2,South
+846,6/15/2016,Fyke Net,LG Area 46,Bluegill,48,2,South
+3114,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,59,2,Narrows
+876,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,60,2,South
+1032,6/15/2016,Fyke Net,LG Area 46,Spotfin Shiner,60,2,South
+1037,6/15/2016,Fyke Net,LG Area 46,Spotfin Shiner,64,2,South
+903,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,41,3,South
+1136,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,41,3,South
+901,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,42,3,South
+912,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,43,3,South
+840,6/15/2016,Fyke Net,LG Area 46,Banded Killifish,50,3,South
+899,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,51,3,South
+884,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,53,3,South
+1034,6/15/2016,Fyke Net,LG Area 46,Spotfin Shiner,59,3,South
+3095,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,61,3,Narrows
+900,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,64,3,South
+3087,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,64,3,Narrows
+1033,6/15/2016,Fyke Net,LG Area 46,Spotfin Shiner,65,3,South
+3541,7/24/2019,Fyke Net,Northwest Bay,Juvenile Sunfish,65,3,South
+3916,7/25/2019,Fyke Net,Hague,Banded Killifish,66,3,North
+3091,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,82,3,Narrows
+857,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,39,4,South
+863,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,41,4,South
+893,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,43,4,South
+906,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,55,4,South
+3775,7/25/2019,Fyke Net,Huletts Landing,Juvenile Sunfish,57,4,North
+865,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,60,4,South
+889,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,63,4,South
+3608,7/25/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,63,4,Narrows
+3769,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,63,4,North
+4078,7/25/2019,Fyke Net,Ticonderoga,Juvenile Sunfish,69,4,North
+3039,6/28/2019,Fyke Net,English Brook,Juvenile Sunfish,74,4,South
+3093,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,74,4,Narrows
+858,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,39,5,South
+1775,6/16/2016,Fyke Net,Log Bay,Pumpkinseed,40,5,South
+861,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,45,5,South
+847,6/15/2016,Fyke Net,LG Area 46,Bluegill,47,5,South
+1774,6/16/2016,Fyke Net,Log Bay,Pumpkinseed,49,5,South
+1106,6/16/2016,Fyke Net,Basin Bay,Rock Bass,51,5,South
+1137,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,54,5,South
+892,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,57,5,South
+913,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,58,5,South
+859,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,65,5,South
+3731,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,65,5,North
+3778,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,66,5,North
+3098,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,70,5,Narrows
+3776,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,70,5,North
+905,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,72,5,South
+3092,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,73,5,Narrows
+3097,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,74,5,Narrows
+3121,7/2/2019,Fyke Net,Paradise Bay,Yellow Perch,74,5,Narrows
+851,6/15/2016,Fyke Net,LG Area 46,Bluntnose Minnow,79,5,South
+3082,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,79,5,Narrows
+3102,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,79,5,Narrows
+841,6/15/2016,Fyke Net,LG Area 46,Banded Killifish,80,5,South
+3105,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,80,5,Narrows
+1035,6/15/2016,Fyke Net,LG Area 46,Spotfin Shiner,81,5,South
+2109,7/22/2016,Fyke Net,NW Bay Brook,Largemouth Bass,82,5,South
+1999,7/22/2016,Fyke Net,Finkle Brook Delta,Banded Killifish,88,5,South
+890,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,51,6,South
+4048,7/25/2019,Fyke Net,Hague,Juvenile Sunfish,59,6,North
+3324,7/24/2019,Fyke Net,English Brook,Juvenile Sunfish,61,6,South
+521,7/29/2015,Seine,LI Camp,Bluegill,64,6,South
+1119,6/16/2016,Fyke Net,Basin Bay,Spotfin Shiner,64,6,South
+3763,7/25/2019,Fyke Net,Huletts Landing,Rock Bass,64,6,North
+3908,7/25/2019,Fyke Net,Hague,Pumpkinseed,65,6,North
+3788,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,66,6,North
+1039,6/15/2016,Fyke Net,LG Area 46,Shiner,67,6,South
+909,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,70,6,South
+3085,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,70,6,Narrows
+3638,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,70,6,North
+3900,7/25/2019,Fyke Net,Hague,Pumpkinseed,70,6,North
+3089,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,71,6,Narrows
+3787,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,72,6,North
+907,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,73,6,South
+3753,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,74,6,North
+3760,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,75,6,North
+514,7/29/2015,Seine,LI Camp,Banded Killifish,76,6,South
+3668,7/25/2019,Fyke Net,Huletts Landing,Banded Killifish,79,6,North
+581,7/29/2015,Seine,LI Camp,Shiner,80,6,South
+583,7/29/2015,Seine,LI Camp,Shiner,80,6,South
+584,7/29/2015,Seine,LI Camp,Shiner,80,6,South
+1036,6/15/2016,Fyke Net,LG Area 46,Spotfin Shiner,81,6,South
+3094,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,81,6,Narrows
+4051,7/25/2019,Fyke Net,Hague,Yellow Perch,82,6,North
+512,7/29/2015,Seine,LI Camp,Banded Killifish,83,6,South
+528,7/29/2015,Seine,LI Camp,Longear Sunfish,85,6,South
+586,7/29/2015,Seine,LI Camp,Shiner,85,6,South
+3735,7/25/2019,Fyke Net,Huletts Landing,Yellow Perch,85,6,North
+3913,7/25/2019,Fyke Net,Hague,Yellow Perch,85,6,North
+3841,7/25/2019,Fyke Net,Huletts Landing,Yellow Perch,88,6,North
+2309,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,92,6,South
+76,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,99,6,North
+3559,7/24/2019,Fyke Net,Northwest Bay,Yellow Perch,99,6,South
+92,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,114,6,North
+862,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,51,7,South
+3597,7/25/2019,Fyke Net,Paradise Bay,Bluegill,69,7,Narrows
+3817,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,70,7,North
+3827,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,74,7,North
+908,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,75,7,South
+3006,6/27/2019,Fyke Net,Bixby,Juvenile Sunfish,79,7,South
+3041,6/28/2019,Fyke Net,English Brook,Juvenile Sunfish,82,7,South
+3086,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,82,7,Narrows
+2988,6/27/2019,Fyke Net,Northwest Bay,Yellow Perch,84,7,South
+3000,6/27/2019,Fyke Net,Northwest Bay,Yellow Perch,84,7,South
+3883,7/25/2019,Fyke Net,Hague,Yellow Perch,84,7,North
+4040,7/25/2019,Fyke Net,Hague,Yellow Perch,84,7,North
+4047,7/25/2019,Fyke Net,Hague,Yellow Perch,84,7,North
+4052,7/25/2019,Fyke Net,Hague,Yellow Perch,84,7,North
+4044,7/25/2019,Fyke Net,Hague,Yellow Perch,86,7,North
+3622,7/25/2019,Fyke Net,Paradise Bay,Yellow Perch,87,7,Narrows
+436,7/28/2015,Seine,Hague Bay,Yellow Perch,88,7,North
+3529,7/24/2019,Fyke Net,Northwest Bay,Yellow Perch,88,7,South
+369,7/28/2015,Seine,Hague Bay,Pumpkinseed,90,7,North
+3878,7/25/2019,Fyke Net,Hague,Yellow Perch,90,7,North
+469,7/28/2015,Seine,Smith Bay,Shiner,100,7,North
+66,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,115,7,North
+3666,7/25/2019,Fyke Net,Huletts Landing,Rock Bass,64,8,North
+888,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,66,8,South
+544,7/29/2015,Seine,LI Camp,Pumpkinseed,73,8,South
+3110,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,73,8,Narrows
+3801,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,73,8,North
+3805,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,73,8,North
+3750,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,75,8,North
+3759,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,78,8,North
+3829,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,78,8,North
+578,7/29/2015,Seine,LI Camp,Shiner,79,8,South
+911,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,79,8,South
+3627,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,79,8,North
+3921,7/25/2019,Fyke Net,Hague,Pumpkinseed,79,8,North
+3088,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,80,8,Narrows
+3113,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,80,8,Narrows
+3641,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,80,8,North
+3643,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,80,8,North
+3756,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,80,8,North
+2992,6/27/2019,Fyke Net,Northwest Bay,Yellow Perch,85,8,South
+557,7/29/2015,Seine,LI Camp,Pumpkinseed,87,8,South
+579,7/29/2015,Seine,LI Camp,Shiner,87,8,South
+592,7/29/2015,Seine,LI Camp,Yellow Perch,87,8,South
+332,7/28/2015,Seine,Gull Bay,Pumpkinseed,89,8,North
+3040,6/28/2019,Fyke Net,English Brook,Yellow Perch,89,8,South
+541,7/29/2015,Seine,LI Camp,Largemouth Bass,91,8,South
+4049,7/25/2019,Fyke Net,Hague,Yellow Perch,91,8,North
+4050,7/25/2019,Fyke Net,Hague,Yellow Perch,91,8,North
+3895,7/25/2019,Fyke Net,Hague,Yellow Perch,93,8,North
+318,7/28/2015,Seine,Gull Bay,Pumpkinseed,95,8,North
+2302,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,95,8,South
+241,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,99,8,South
+194,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,107,8,South
+44,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,108,8,North
+207,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,109,8,South
+214,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,109,8,South
+62,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,110,8,North
+13,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,113,8,North
+882,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,70,9,South
+3816,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,75,9,North
+3364,7/24/2019,Fyke Net,Harris Bay,Juvenile Sunfish,76,9,South
+3614,7/25/2019,Fyke Net,Paradise Bay,Pumpkinseed,77,9,Narrows
+3553,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,80,9,South
+3607,7/25/2019,Fyke Net,Paradise Bay,Bluegill,80,9,Narrows
+3747,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,80,9,North
+3907,7/25/2019,Fyke Net,Hague,Pumpkinseed,80,9,North
+3635,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,81,9,North
+3115,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,82,9,Narrows
+3331,7/24/2019,Fyke Net,English Brook,Pumpkinseed,82,9,South
+3606,7/25/2019,Fyke Net,Paradise Bay,Bluegill,82,9,Narrows
+3755,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,83,9,North
+3873,7/25/2019,Fyke Net,Hague,Pumpkinseed,83,9,North
+3080,6/28/2019,Fyke Net,Harris Bay,Juvenile Sunfish,87,9,South
+3890,7/25/2019,Fyke Net,Hague,Pumpkinseed,87,9,North
+4041,7/25/2019,Fyke Net,Hague,Yellow Perch,89,9,North
+3546,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,94,9,South
+3621,7/25/2019,Fyke Net,Paradise Bay,Yellow Perch,95,9,Narrows
+4057,7/25/2019,Fyke Net,Hague,Yellow Perch,95,9,North
+3888,7/25/2019,Fyke Net,Hague,Yellow Perch,97,9,North
+3912,7/25/2019,Fyke Net,Hague,Yellow Perch,99,9,North
+3578,7/24/2019,Fyke Net,Northwest Bay,Yellow Perch,105,9,South
+164,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,106,9,South
+204,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,106,9,South
+117,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,107,9,North
+128,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,107,9,North
+63,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,108,9,North
+153,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,108,9,North
+192,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,108,9,South
+201,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,109,9,South
+211,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,110,9,South
+244,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,111,9,South
+216,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,113,9,South
+220,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,113,9,South
+60,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,114,9,North
+212,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,114,9,South
+40,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,115,9,North
+180,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,115,9,South
+25,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,116,9,North
+398,7/28/2015,Seine,Hague Bay,Pumpkinseed,55,10,North
+914,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,61,10,South
+3422,7/24/2019,Fyke Net,Harris Bay,Juvenile Sunfish,72,10,South
+587,7/29/2015,Seine,LI Camp,Shiner,77,10,South
+2033,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,77,10,South
+864,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,78,10,South
+424,7/28/2015,Seine,Hague Bay,Pumpkinseed,80,10,North
+547,7/29/2015,Seine,LI Camp,Pumpkinseed,80,10,South
+346,7/28/2015,Seine,Gull Bay,Shiner,81,10,North
+2101,7/22/2016,Fyke Net,Finkle Brook Delta,Rock Bass,81,10,South
+560,7/29/2015,Seine,LI Camp,Pumpkinseed,82,10,South
+2032,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,82,10,South
+3917,7/25/2019,Fyke Net,Hague,Pumpkinseed,82,10,North
+2204,5/25/2017,Fyke Net,Finkle Brook Delta,Pumpkinseed,83,10,South
+3619,7/25/2019,Fyke Net,Paradise Bay,Bluegill,84,10,Narrows
+3732,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,86,10,North
+924,6/15/2016,Fyke Net,LG Area 46,Rock Bass,87,10,South
+2026,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,87,10,South
+409,7/28/2015,Seine,Hague Bay,Pumpkinseed,88,10,North
+2021,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,88,10,South
+898,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,90,10,South
+3704,7/25/2019,Fyke Net,Huletts Landing,Smallmouth Bass,90,10,North
+548,7/29/2015,Seine,LI Camp,Pumpkinseed,91,10,South
+438,7/28/2015,Seine,Hague Bay,Yellow Perch,95,10,North
+4076,7/25/2019,Fyke Net,Ticonderoga,Smallmouth Bass,96,10,North
+309,7/28/2015,Seine,Gull Bay,Pumpkinseed,97,10,North
+447,7/28/2015,Seine,Smith Bay,Largemouth Bass,97,10,North
+3887,7/25/2019,Fyke Net,Hague,Yellow Perch,102,10,North
+35,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,109,10,North
+122,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,109,10,North
+202,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,111,10,South
+59,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,112,10,North
+218,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,112,10,South
+4,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,113,10,North
+196,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,113,10,South
+24,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,114,10,North
+38,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,114,10,North
+45,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,114,10,North
+187,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,114,10,South
+7,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,115,10,North
+61,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,115,10,North
+217,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,115,10,South
+21,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,116,10,North
+166,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,116,10,South
+195,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,116,10,South
+213,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,116,10,South
+154,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,117,10,North
+33,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,119,10,North
+206,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,119,10,South
+209,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,119,10,South
+226,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,119,10,South
+147,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,120,10,North
+234,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,120,10,South
+52,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,121,10,North
+2,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,122,10,North
+2273,6/15/2017,E-Fishing,NW Bay Delta,Chain Pickerel,127,10,South
+3803,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,78,11,North
+3800,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,80,11,North
+3319,7/24/2019,Fyke Net,English Brook,Pumpkinseed,82,11,South
+3782,7/25/2019,Fyke Net,Huletts Landing,Rock Bass,82,11,North
+3340,7/24/2019,Fyke Net,English Brook,Pumpkinseed,83,11,South
+3624,7/25/2019,Fyke Net,Paradise Bay,Bluegill,85,11,Narrows
+3749,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,86,11,North
+3118,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,89,11,Narrows
+3547,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,90,11,South
+2986,6/27/2019,Fyke Net,Northwest Bay,Pumpkinseed,94,11,South
+3791,7/25/2019,Fyke Net,Huletts Landing,Yellow Perch,95,11,North
+3815,7/25/2019,Fyke Net,Huletts Landing,Yellow Perch,97,11,North
+4061,7/25/2019,Fyke Net,Ticonderoga,Smallmouth Bass,99,11,North
+3886,7/25/2019,Fyke Net,Hague,Yellow Perch,105,11,North
+155,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,109,11,North
+54,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,113,11,North
+49,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,114,11,North
+129,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,114,11,North
+149,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,115,11,North
+239,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,115,11,South
+242,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,115,11,South
+9,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,116,11,North
+47,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,116,11,North
+53,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,116,11,North
+111,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,116,11,North
+174,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,116,11,South
+223,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,116,11,South
+228,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,116,11,South
+67,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,117,11,North
+79,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,117,11,North
+134,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,117,11,North
+32,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,118,11,North
+56,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,118,11,North
+65,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,118,11,North
+229,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,119,11,South
+57,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,120,11,North
+156,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,120,11,North
+210,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,120,11,South
+58,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,121,11,North
+18,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,122,11,North
+20,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,122,11,North
+51,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,122,11,North
+163,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,122,11,South
+41,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,123,11,North
+235,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,123,11,South
+15,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,124,11,North
+11,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,126,11,North
+200,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,128,11,South
+208,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,130,11,South
+448,7/28/2015,Seine,Smith Bay,Largemouth Bass,207,11,North
+3117,7/2/2019,Fyke Net,Paradise Bay,Pumpkinseed,82,12,Narrows
+3757,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,85,12,North
+3785,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,85,12,North
+3875,7/25/2019,Fyke Net,Hague,Pumpkinseed,85,12,North
+546,7/29/2015,Seine,LI Camp,Pumpkinseed,86,12,South
+553,7/29/2015,Seine,LI Camp,Pumpkinseed,86,12,South
+3625,7/25/2019,Fyke Net,Paradise Bay,Bluegill,86,12,Narrows
+3808,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,86,12,North
+551,7/29/2015,Seine,LI Camp,Pumpkinseed,90,12,South
+568,7/29/2015,Seine,LI Camp,Pumpkinseed,90,12,South
+571,7/29/2015,Seine,LI Camp,Pumpkinseed,90,12,South
+572,7/29/2015,Seine,LI Camp,Pumpkinseed,90,12,South
+3557,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,90,12,South
+3772,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,90,12,North
+3828,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,90,12,North
+410,7/28/2015,Seine,Hague Bay,Pumpkinseed,91,12,North
+3703,7/25/2019,Fyke Net,Huletts Landing,Bluegill,92,12,North
+4035,7/25/2019,Fyke Net,Hague,Golden Shiner,92,12,North
+3651,7/25/2019,Fyke Net,Huletts Landing,Rock Bass,94,12,North
+3116,7/2/2019,Fyke Net,Paradise Bay,Yellow Perch,96,12,Narrows
+543,7/29/2015,Seine,LI Camp,Largemouth Bass,100,12,South
+2990,6/27/2019,Fyke Net,Northwest Bay,Pumpkinseed,100,12,South
+3876,7/25/2019,Fyke Net,Hague,Yellow Perch,100,12,North
+591,7/29/2015,Seine,LI Camp,Yellow Perch,102,12,South
+3526,7/24/2019,Fyke Net,Bixby,Smallmouth Bass,108,12,South
+130,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,109,12,North
+19,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,112,12,North
+50,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,115,12,North
+3905,7/25/2019,Fyke Net,Hague,Yellow Perch,115,12,North
+28,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,116,12,North
+113,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,116,12,North
+169,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,117,12,South
+181,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,117,12,South
+197,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,117,12,South
+26,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,118,12,North
+34,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,118,12,North
+151,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,118,12,North
+245,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,118,12,South
+3,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,119,12,North
+43,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,119,12,North
+48,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,119,12,North
+191,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,119,12,South
+64,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,120,12,North
+120,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,120,12,North
+219,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,120,12,South
+171,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,121,12,South
+84,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,122,12,North
+31,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,123,12,North
+110,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,124,12,North
+150,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,124,12,North
+148,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,125,12,North
+12,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,126,12,North
+22,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,126,12,North
+221,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,128,12,South
+429,7/28/2015,Seine,Hague Bay,Pumpkinseed,65,13,North
+3354,7/24/2019,Fyke Net,English Brook,Pumpkinseed,76,13,South
+3840,7/25/2019,Fyke Net,Huletts Landing,Redbreast Sunfish,80,13,North
+3824,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,87,13,North
+425,7/28/2015,Seine,Hague Bay,Pumpkinseed,90,13,North
+883,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,90,13,South
+3620,7/25/2019,Fyke Net,Paradise Bay,Bluegill,90,13,Narrows
+3745,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,90,13,North
+3758,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,90,13,North
+562,7/29/2015,Seine,LI Camp,Pumpkinseed,95,13,South
+3344,7/24/2019,Fyke Net,English Brook,Yellow Perch,105,13,South
+3447,7/24/2019,Fyke Net,Bixby,Smallmouth Bass,110,13,South
+3897,7/25/2019,Fyke Net,Hague,Yellow Perch,110,13,North
+29,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,117,13,North
+231,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,117,13,South
+132,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,120,13,North
+185,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,121,13,South
+139,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,122,13,North
+240,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,122,13,South
+46,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,124,13,North
+137,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,124,13,North
+102,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,125,13,North
+199,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,125,13,South
+152,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,126,13,North
+233,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,126,13,South
+23,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,131,13,North
+566,7/29/2015,Seine,LI Camp,Pumpkinseed,85,14,South
+550,7/29/2015,Seine,LI Camp,Pumpkinseed,87,14,South
+886,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,87,14,South
+552,7/29/2015,Seine,LI Camp,Pumpkinseed,88,14,South
+423,7/28/2015,Seine,Hague Bay,Pumpkinseed,90,14,North
+3425,7/24/2019,Fyke Net,Bixby,Pumpkinseed,91,14,South
+3779,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,91,14,North
+3612,7/25/2019,Fyke Net,Paradise Bay,Bluegill,92,14,Narrows
+3120,7/2/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,93,14,Narrows
+3616,7/25/2019,Fyke Net,Paradise Bay,Bluegill,94,14,Narrows
+3328,7/24/2019,Fyke Net,English Brook,Pumpkinseed,95,14,South
+420,7/28/2015,Seine,Hague Bay,Pumpkinseed,96,14,North
+421,7/28/2015,Seine,Hague Bay,Pumpkinseed,96,14,North
+3090,7/2/2019,Fyke Net,Paradise Bay,Pumpkinseed,100,14,Narrows
+3877,7/25/2019,Fyke Net,Hague,Yellow Perch,104,14,North
+523,7/29/2015,Seine,LI Camp,Bluegill,105,14,South
+3371,7/24/2019,Fyke Net,Harris Bay,Smallmouth Bass,105,14,South
+3896,7/25/2019,Fyke Net,Hague,Yellow Perch,106,14,North
+99,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,108,14,North
+3562,7/24/2019,Fyke Net,Northwest Bay,Yellow Perch,112,14,South
+106,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,114,14,North
+30,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,117,14,North
+205,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,118,14,South
+131,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,122,14,North
+143,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,124,14,North
+16,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,127,14,North
+135,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,129,14,North
+3587,7/25/2019,Fyke Net,Paradise Bay,Juvenile Sunfish,49,15,Narrows
+2042,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,71,15,South
+432,7/28/2015,Seine,Hague Bay,Pumpkinseed,75,15,North
+2005,7/22/2016,Fyke Net,Finkle Brook Delta,Bluegill,81,15,South
+869,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,86,15,South
+2103,7/22/2016,Fyke Net,Finkle Brook Delta,Rock Bass,86,15,South
+3736,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,90,15,North
+3754,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,90,15,North
+3811,7/25/2019,Fyke Net,Huletts Landing,Redbreast Sunfish,90,15,North
+3825,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,90,15,North
+3910,7/25/2019,Fyke Net,Hague,Pumpkinseed,90,15,North
+2114,7/22/2016,Fyke Net,NW Bay Brook,Pumpkinseed,91,15,South
+853,6/15/2016,Fyke Net,LG Area 46,Largemouth Bass,92,15,South
+526,7/29/2015,Seine,LI Camp,Longear Sunfish,93,15,South
+3798,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,93,15,North
+331,7/28/2015,Seine,Gull Bay,Pumpkinseed,94,15,North
+322,7/28/2015,Seine,Gull Bay,Pumpkinseed,95,15,North
+329,7/28/2015,Seine,Gull Bay,Pumpkinseed,95,15,North
+452,7/28/2015,Seine,Smith Bay,Pumpkinseed,95,15,North
+555,7/29/2015,Seine,LI Camp,Pumpkinseed,95,15,South
+3615,7/25/2019,Fyke Net,Paradise Bay,Bluegill,95,15,Narrows
+3764,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,95,15,North
+2020,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,96,15,South
+3567,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,96,15,South
+411,7/28/2015,Seine,Hague Bay,Pumpkinseed,98,15,North
+4045,7/25/2019,Fyke Net,Hague,Yellow Perch,104,15,North
+4082,7/25/2019,Fyke Net,Ticonderoga,Smallmouth Bass,109,15,North
+852,6/15/2016,Fyke Net,LG Area 46,Largemouth Bass,110,15,South
+3872,7/25/2019,Fyke Net,Hague,Yellow Perch,112,15,North
+3889,7/25/2019,Fyke Net,Hague,Yellow Perch,115,15,North
+136,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,116,15,North
+108,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,118,15,North
+236,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,118,15,South
+182,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,119,15,South
+178,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,120,15,South
+104,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,122,15,North
+167,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,123,15,South
+463,7/28/2015,Seine,Smith Bay,Pumpkinseed,125,15,North
+14,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,126,15,North
+145,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,126,15,North
+119,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,127,15,North
+127,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,127,15,North
+238,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,128,15,South
+144,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,129,15,North
+36,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,130,15,North
+142,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,131,15,North
+186,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,131,15,South
+198,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,132,15,South
+165,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,134,15,South
+390,7/28/2015,Seine,Hague Bay,Pumpkinseed,85,16,North
+442,7/28/2015,Seine,Hague Bay,Yellow Perch,85,16,North
+524,7/29/2015,Seine,LI Camp,Bluegill,87,16,South
+3366,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,88,16,South
+559,7/29/2015,Seine,LI Camp,Pumpkinseed,90,16,South
+386,7/28/2015,Seine,Hague Bay,Pumpkinseed,92,16,North
+3497,7/24/2019,Fyke Net,Bixby,Rock Bass,92,16,South
+3741,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,92,16,North
+530,7/29/2015,Seine,LI Camp,Longear Sunfish,95,16,South
+3628,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,95,16,North
+419,7/28/2015,Seine,Hague Bay,Pumpkinseed,96,16,North
+565,7/29/2015,Seine,LI Camp,Pumpkinseed,97,16,South
+321,7/28/2015,Seine,Gull Bay,Pumpkinseed,99,16,North
+342,7/28/2015,Seine,Gull Bay,Pumpkinseed,100,16,North
+392,7/28/2015,Seine,Hague Bay,Pumpkinseed,100,16,North
+561,7/29/2015,Seine,LI Camp,Pumpkinseed,100,16,South
+3549,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,100,16,South
+3734,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,100,16,North
+3106,7/2/2019,Fyke Net,Paradise Bay,Bluegill,101,16,Narrows
+3059,6/28/2019,Fyke Net,English Brook,Pumpkinseed,110,16,South
+3469,7/24/2019,Fyke Net,Bixby,Pumpkinseed,110,16,South
+4084,7/25/2019,Fyke Net,Ticonderoga,Smallmouth Bass,110,16,North
+3893,7/25/2019,Fyke Net,Hague,Yellow Perch,112,16,North
+539,7/29/2015,Seine,LI Camp,Largemouth Bass,113,16,South
+77,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,122,16,North
+88,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,122,16,North
+91,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,122,16,North
+101,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,122,16,North
+95,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,124,16,North
+81,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,125,16,North
+98,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,125,16,North
+75,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,126,16,North
+118,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,126,16,North
+179,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,126,16,South
+123,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,127,16,North
+146,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,127,16,North
+73,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,128,16,North
+188,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,128,16,South
+230,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,129,16,South
+55,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,132,16,North
+374,7/28/2015,Seine,Hague Bay,Pumpkinseed,86,17,North
+388,7/28/2015,Seine,Hague Bay,Pumpkinseed,86,17,North
+396,7/28/2015,Seine,Hague Bay,Pumpkinseed,90,17,North
+439,7/28/2015,Seine,Hague Bay,Yellow Perch,90,17,North
+3365,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,91,17,South
+3642,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,95,17,North
+3765,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,95,17,North
+3813,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,95,17,North
+3079,6/28/2019,Fyke Net,Harris Bay,Redbreast Sunfish,96,17,South
+3347,7/24/2019,Fyke Net,English Brook,Pumpkinseed,96,17,South
+3799,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,96,17,North
+3826,7/25/2019,Fyke Net,Huletts Landing,Rock Bass,96,17,North
+3410,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,99,17,South
+3623,7/25/2019,Fyke Net,Paradise Bay,Pumpkinseed,101,17,Narrows
+326,7/28/2015,Seine,Gull Bay,Pumpkinseed,102,17,North
+3119,7/2/2019,Fyke Net,Paradise Bay,Pumpkinseed,104,17,Narrows
+168,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,112,17,South
+72,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,115,17,North
+3911,7/25/2019,Fyke Net,Hague,Yellow Perch,115,17,North
+94,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,118,17,North
+105,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,119,17,North
+74,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,120,17,North
+103,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,123,17,North
+173,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,124,17,South
+4026,7/25/2019,Fyke Net,Hague,Yellow Perch,124,17,North
+89,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,125,17,North
+96,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,125,17,North
+114,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,125,17,North
+184,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,125,17,South
+215,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,127,17,South
+177,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,128,17,South
+232,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,129,17,South
+159,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,131,17,South
+27,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,132,17,North
+225,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,132,17,South
+124,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,133,17,North
+140,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,134,17,North
+42,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,136,17,North
+175,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,136,17,South
+399,7/28/2015,Seine,Hague Bay,Pumpkinseed,80,18,North
+554,7/29/2015,Seine,LI Camp,Pumpkinseed,85,18,South
+394,7/28/2015,Seine,Hague Bay,Pumpkinseed,90,18,North
+404,7/28/2015,Seine,Hague Bay,Pumpkinseed,93,18,North
+3321,7/24/2019,Fyke Net,English Brook,Pumpkinseed,93,18,South
+352,7/28/2015,Seine,Hague Bay,Pumpkinseed,94,18,North
+363,7/28/2015,Seine,Hague Bay,Pumpkinseed,95,18,North
+875,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,95,18,South
+366,7/28/2015,Seine,Hague Bay,Pumpkinseed,98,18,North
+401,7/28/2015,Seine,Hague Bay,Pumpkinseed,98,18,North
+3571,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,98,18,South
+3737,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,99,18,North
+3784,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,99,18,North
+430,7/28/2015,Seine,Hague Bay,Pumpkinseed,100,18,North
+3487,7/24/2019,Fyke Net,Bixby,Rock Bass,100,18,South
+337,7/28/2015,Seine,Gull Bay,Pumpkinseed,103,18,North
+320,7/28/2015,Seine,Gull Bay,Pumpkinseed,104,18,North
+323,7/28/2015,Seine,Gull Bay,Pumpkinseed,105,18,North
+443,7/28/2015,Seine,Hague Bay,Yellow Perch,105,18,North
+314,7/28/2015,Seine,Gull Bay,Pumpkinseed,108,18,North
+339,7/28/2015,Seine,Gull Bay,Pumpkinseed,109,18,North
+315,7/28/2015,Seine,Gull Bay,Pumpkinseed,110,18,North
+308,7/28/2015,Seine,Gull Bay,Pumpkinseed,112,18,North
+563,7/29/2015,Seine,LI Camp,Pumpkinseed,117,18,South
+3914,7/25/2019,Fyke Net,Hague,Yellow Perch,119,18,North
+69,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,120,18,North
+115,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,123,18,North
+109,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,124,18,North
+161,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,124,18,South
+5,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,125,18,North
+17,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,126,18,North
+170,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,126,18,South
+193,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,127,18,South
+6,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,128,18,North
+80,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,128,18,North
+97,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,128,18,North
+243,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,128,18,South
+70,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,129,18,North
+87,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,132,18,North
+190,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,132,18,South
+82,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,133,18,North
+85,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,133,18,North
+222,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,133,18,South
+224,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,133,18,South
+37,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,135,18,North
+176,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,135,18,South
+203,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,136,18,South
+133,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,137,18,North
+138,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,137,18,North
+141,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,138,18,North
+39,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,139,18,North
+377,7/28/2015,Seine,Hague Bay,Pumpkinseed,93,19,North
+3343,7/24/2019,Fyke Net,English Brook,Pumpkinseed,95,19,South
+373,7/28/2015,Seine,Hague Bay,Pumpkinseed,98,19,North
+3548,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,100,19,South
+371,7/28/2015,Seine,Hague Bay,Pumpkinseed,104,19,North
+330,7/28/2015,Seine,Gull Bay,Pumpkinseed,110,19,North
+324,7/28/2015,Seine,Gull Bay,Pumpkinseed,111,19,North
+1040,6/15/2016,Fyke Net,LG Area 46,Yellow Perch,119,19,South
+3882,7/25/2019,Fyke Net,Hague,Yellow Perch,120,19,North
+3892,7/25/2019,Fyke Net,Hague,Yellow Perch,120,19,North
+227,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,128,19,South
+107,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,130,19,North
+10,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,132,19,North
+78,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,132,19,North
+126,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,132,19,North
+160,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,133,19,South
+172,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,134,19,South
+68,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,135,19,North
+90,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,135,19,North
+183,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,135,19,South
+237,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,136,19,South
+100,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,138,19,North
+1979,7/22/2016,Fyke Net,Bear Point,Rock Bass,74,20,South
+428,7/28/2015,Seine,Hague Bay,Pumpkinseed,85,20,North
+1959,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,88,20,South
+1968,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,88,20,South
+1967,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,89,20,South
+408,7/28/2015,Seine,Hague Bay,Pumpkinseed,92,20,North
+407,7/28/2015,Seine,Hague Bay,Pumpkinseed,93,20,North
+361,7/28/2015,Seine,Hague Bay,Pumpkinseed,94,20,North
+382,7/28/2015,Seine,Hague Bay,Pumpkinseed,95,20,North
+381,7/28/2015,Seine,Hague Bay,Pumpkinseed,98,20,North
+2030,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,98,20,South
+416,7/28/2015,Seine,Hague Bay,Pumpkinseed,99,20,North
+2027,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,99,20,South
+3796,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,99,20,North
+427,7/28/2015,Seine,Hague Bay,Pumpkinseed,100,20,North
+1095,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,100,20,South
+3774,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,100,20,North
+3822,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,100,20,North
+3395,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,101,20,South
+365,7/28/2015,Seine,Hague Bay,Pumpkinseed,102,20,North
+389,7/28/2015,Seine,Hague Bay,Pumpkinseed,102,20,North
+1947,7/22/2016,Fyke Net,Bear Point,Pumpkinseed,102,20,South
+356,7/28/2015,Seine,Hague Bay,Pumpkinseed,103,20,North
+2024,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,103,20,South
+450,7/28/2015,Seine,Smith Bay,Pumpkinseed,104,20,North
+3699,7/25/2019,Fyke Net,Huletts Landing,Rock Bass,104,20,North
+440,7/28/2015,Seine,Hague Bay,Yellow Perch,105,20,North
+444,7/28/2015,Seine,Hague Bay,Yellow Perch,105,20,North
+453,7/28/2015,Seine,Smith Bay,Pumpkinseed,105,20,North
+1951,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,105,20,South
+3701,7/25/2019,Fyke Net,Huletts Landing,Redbreast Sunfish,105,20,North
+531,7/29/2015,Seine,LI Camp,Longear Sunfish,108,20,South
+529,7/29/2015,Seine,LI Camp,Longear Sunfish,110,20,South
+1768,6/16/2016,Fyke Net,Log Bay,Pumpkinseed,110,20,South
+311,7/28/2015,Seine,Gull Bay,Pumpkinseed,113,20,North
+338,7/28/2015,Seine,Gull Bay,Pumpkinseed,115,20,North
+3600,7/25/2019,Fyke Net,Paradise Bay,Pumpkinseed,116,20,Narrows
+4038,7/25/2019,Fyke Net,Hague,Yellow Perch,120,20,North
+435,7/28/2015,Seine,Hague Bay,Yellow Perch,121,20,North
+1901,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,127,20,North
+93,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,128,20,North
+4024,7/25/2019,Fyke Net,Hague,Yellow Perch,128,20,North
+1,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,133,20,North
+162,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,135,20,South
+83,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,138,20,North
+121,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,139,20,North
+125,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,140,20,North
+1763,6/16/2016,Fyke Net,Log Bay,Chain Pickerel,140,20,South
+116,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,141,20,North
+158,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,150,20,South
+904,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,90,21,South
+3493,7/24/2019,Fyke Net,Bixby,Rock Bass,100,21,South
+3751,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,100,21,North
+380,7/28/2015,Seine,Hague Bay,Pumpkinseed,102,21,North
+3770,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,102,21,North
+3604,7/25/2019,Fyke Net,Paradise Bay,Pumpkinseed,103,21,Narrows
+364,7/28/2015,Seine,Hague Bay,Pumpkinseed,105,21,North
+379,7/28/2015,Seine,Hague Bay,Pumpkinseed,105,21,North
+532,7/29/2015,Seine,LI Camp,Longear Sunfish,105,21,South
+874,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,105,21,South
+3101,7/2/2019,Fyke Net,Paradise Bay,Pumpkinseed,105,21,Narrows
+3997,7/25/2019,Fyke Net,Hague,Bluegill,108,21,North
+896,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,112,21,South
+3568,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,113,21,South
+71,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,135,21,North
+157,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,139,21,South
+189,4/26/2015,Dipnet,West Brook Footbridge,Rainbow Smelt,141,21,South
+86,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,145,21,North
+3048,6/28/2019,Fyke Net,English Brook,Pumpkinseed,99,22,South
+3740,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,100,22,North
+3388,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,104,22,South
+3556,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,105,22,South
+3629,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,105,22,North
+3761,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,105,22,North
+556,7/29/2015,Seine,LI Camp,Pumpkinseed,106,22,South
+3583,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,106,22,South
+3479,7/24/2019,Fyke Net,Bixby,Pumpkinseed,107,22,South
+3565,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,110,22,South
+3584,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,110,22,South
+4033,7/25/2019,Fyke Net,Hague,Smallmouth Bass,110,22,North
+545,7/29/2015,Seine,LI Camp,Pumpkinseed,111,22,South
+3099,7/2/2019,Fyke Net,Paradise Bay,Bluegill,111,22,Narrows
+459,7/28/2015,Seine,Smith Bay,Pumpkinseed,112,22,North
+3684,7/25/2019,Fyke Net,Huletts Landing,Redbreast Sunfish,112,22,North
+455,7/28/2015,Seine,Smith Bay,Pumpkinseed,115,22,North
+340,7/28/2015,Seine,Gull Bay,Pumpkinseed,116,22,North
+367,7/28/2015,Seine,Hague Bay,Pumpkinseed,117,22,North
+3393,7/24/2019,Fyke Net,Harris Bay,Smallmouth Bass,120,22,South
+3881,7/25/2019,Fyke Net,Hague,Yellow Perch,120,22,North
+3645,7/25/2019,Fyke Net,Huletts Landing,Smallmouth Bass,124,22,North
+437,7/28/2015,Seine,Hague Bay,Yellow Perch,126,22,North
+433,7/28/2015,Seine,Hague Bay,Yellow Perch,129,22,North
+306,7/28/2015,Seine,Gull Bay,Largemouth Bass,134,22,North
+112,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,147,22,North
+3351,7/24/2019,Fyke Net,English Brook,Pumpkinseed,99,23,South
+405,7/28/2015,Seine,Hague Bay,Pumpkinseed,100,23,North
+3797,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,100,23,North
+3810,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,104,23,North
+3794,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,105,23,North
+3601,7/25/2019,Fyke Net,Paradise Bay,Pumpkinseed,107,23,Narrows
+3613,7/25/2019,Fyke Net,Paradise Bay,Bluegill,109,23,Narrows
+3909,7/25/2019,Fyke Net,Hague,Pumpkinseed,110,23,North
+4053,7/25/2019,Fyke Net,Hague,Yellow Perch,126,23,North
+4039,7/25/2019,Fyke Net,Hague,Yellow Perch,127,23,North
+8,4/26/2015,Dipnet,Hague Brook,Rainbow Smelt,150,23,North
+3542,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,105,24,South
+3823,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,105,24,North
+4085,7/25/2019,Fyke Net,Ticonderoga,Bluegill,105,24,North
+567,7/29/2015,Seine,LI Camp,Pumpkinseed,110,24,South
+3618,7/25/2019,Fyke Net,Paradise Bay,Bluegill,110,24,Narrows
+3771,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,110,24,North
+873,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,112,24,South
+2038,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,46,25,South
+2053,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,102,25,South
+2003,7/22/2016,Fyke Net,Finkle Brook Delta,Bluegill,103,25,South
+2022,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,104,25,South
+2028,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,107,25,South
+2036,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,108,25,South
+558,7/29/2015,Seine,LI Camp,Pumpkinseed,109,25,South
+2023,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,111,25,South
+3084,7/2/2019,Fyke Net,Paradise Bay,Pumpkinseed,117,25,Narrows
+2289,6/15/2017,E-Fishing,NW Bay Delta,Pumpkinseed,119,25,South
+3739,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,120,25,North
+312,7/28/2015,Seine,Gull Bay,Pumpkinseed,124,25,North
+3821,7/25/2019,Fyke Net,Huletts Landing,Yellow Perch,135,25,North
+1904,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,139.7,25,North
+866,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,108,26,South
+3633,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,110,26,North
+3812,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,111,26,North
+2996,6/27/2019,Fyke Net,Northwest Bay,Rock Bass,113,26,South
+3036,6/27/2019,Fyke Net,Bixby,Pumpkinseed,113,26,South
+3605,7/25/2019,Fyke Net,Paradise Bay,Bluegill,114,26,Narrows
+519,7/29/2015,Seine,LI Camp,Bluegill,115,26,South
+3472,7/24/2019,Fyke Net,Bixby,Pumpkinseed,115,26,South
+3044,6/28/2019,Fyke Net,English Brook,Pumpkinseed,122,26,South
+3401,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,110,27,South
+3096,7/2/2019,Fyke Net,Paradise Bay,Pumpkinseed,122,27,Narrows
+461,7/28/2015,Seine,Smith Bay,Pumpkinseed,105,28,North
+4043,7/25/2019,Fyke Net,Hague,Bluegill,109,28,North
+3783,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,110,28,North
+868,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,111,28,South
+872,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,112,28,South
+3462,7/24/2019,Fyke Net,Bixby,Pumpkinseed,112,28,South
+3555,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,112,28,South
+3748,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,112,28,North
+3819,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,115,28,North
+3415,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,119,28,South
+441,7/28/2015,Seine,Hague Bay,Yellow Perch,125,28,North
+3355,7/24/2019,Fyke Net,English Brook,Pumpkinseed,100,29,South
+417,7/28/2015,Seine,Hague Bay,Pumpkinseed,109,29,North
+3793,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,110,29,North
+3781,7/25/2019,Fyke Net,Huletts Landing,Redbreast Sunfish,113,29,North
+2982,6/27/2019,Fyke Net,Northwest Bay,Rock Bass,115,29,South
+3369,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,115,29,South
+2994,6/27/2019,Fyke Net,Northwest Bay,Rock Bass,127,29,South
+3486,7/24/2019,Fyke Net,Bixby,Rock Bass,139,29,South
+418,7/28/2015,Seine,Hague Bay,Pumpkinseed,104,30,North
+1945,7/22/2016,Fyke Net,Bear Point,Pumpkinseed,105,30,South
+1939,7/22/2016,Fyke Net,Bear Point,Largemouth Bass,106,30,South
+2039,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,106,30,South
+403,7/28/2015,Seine,Hague Bay,Pumpkinseed,108,30,North
+3047,6/28/2019,Fyke Net,English Brook,Pumpkinseed,108,30,South
+4089,7/25/2019,Fyke Net,Ticonderoga,Bluegill,109,30,North
+3420,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,112,30,South
+2055,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,113,30,South
+2031,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,114,30,South
+414,7/28/2015,Seine,Hague Bay,Pumpkinseed,115,30,North
+527,7/29/2015,Seine,LI Camp,Longear Sunfish,115,30,South
+3054,6/28/2019,Fyke Net,English Brook,Pumpkinseed,115,30,South
+549,7/29/2015,Seine,LI Camp,Pumpkinseed,117,30,South
+3581,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,117,30,South
+2998,6/27/2019,Fyke Net,Northwest Bay,Rock Bass,120,30,South
+456,7/28/2015,Seine,Smith Bay,Pumpkinseed,123,30,North
+1966,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,126,30,South
+1912,7/21/2016,Fyke Net,Hague Delta,Rock Bass,133.4,30,North
+1900,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,139.7,30,North
+1910,7/21/2016,Fyke Net,Hague Delta,Rock Bass,142.9,30,North
+1909,7/21/2016,Fyke Net,Hague Delta,Rock Bass,146.1,30,North
+1860,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,168,30,Narrows
+2997,6/27/2019,Fyke Net,Northwest Bay,Pumpkinseed,123,31,South
+3576,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,110,32,South
+3894,7/25/2019,Fyke Net,Hague,Rock Bass,112,32,North
+3795,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,115,32,North
+3809,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,115,32,North
+3552,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,120,32,South
+3046,6/28/2019,Fyke Net,English Brook,Pumpkinseed,123,32,South
+3049,6/28/2019,Fyke Net,English Brook,Pumpkinseed,129,32,South
+3806,7/25/2019,Fyke Net,Huletts Landing,Yellow Perch,140,32,North
+3762,7/25/2019,Fyke Net,Huletts Landing,Yellow Perch,146,32,North
+3037,6/27/2019,Fyke Net,Bixby,Pumpkinseed,115,33,South
+3766,7/25/2019,Fyke Net,Huletts Landing,Bluegill,120,33,North
+3034,6/27/2019,Fyke Net,Bixby,Pumpkinseed,121,33,South
+3575,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,121,33,South
+3055,6/28/2019,Fyke Net,English Brook,Yellow Perch,139,33,South
+3349,7/24/2019,Fyke Net,English Brook,Pumpkinseed,112,34,South
+3490,7/24/2019,Fyke Net,Bixby,Rock Bass,115,34,South
+3545,7/24/2019,Fyke Net,Northwest Bay,Bluegill,120,34,South
+3833,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,122,34,North
+3807,7/25/2019,Fyke Net,Huletts Landing,Bluegill,125,34,North
+3128,7/2/2019,Fyke Net,Huletts Landing,Smallmouth Bass,145,34,North
+400,7/28/2015,Seine,Hague Bay,Pumpkinseed,115,35,North
+2025,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,115,35,South
+2050,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,119,35,South
+477,7/29/2015,Gill Net,North Dome,Pumpkinseed,120,35,South
+3538,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,120,35,South
+842,6/15/2016,Fyke Net,LG Area 46,Bluegill,122,35,South
+457,7/28/2015,Seine,Smith Bay,Pumpkinseed,127,35,North
+1919,7/21/2016,Fyke Net,Hague Delta,Rock Bass,139.7,35,North
+307,7/28/2015,Seine,Gull Bay,Pumpkinseed,142,35,North
+3646,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,120,36,North
+3561,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,122,36,South
+335,7/28/2015,Seine,Gull Bay,Pumpkinseed,125,36,North
+350,7/28/2015,Seine,Gull Bay,Yellow Perch,146,36,North
+3570,7/24/2019,Fyke Net,Northwest Bay,Yellow Perch,150,36,South
+3346,7/24/2019,Fyke Net,English Brook,Pumpkinseed,114,37,South
+848,6/15/2016,Fyke Net,LG Area 46,Bluegill,120,37,South
+3416,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,121,37,South
+327,7/28/2015,Seine,Gull Bay,Pumpkinseed,126,37,North
+511,7/29/2015,Seine,Huddle Bay,Yellow Perch,156,37,South
+3790,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,120,38,North
+406,7/28/2015,Seine,Hague Bay,Pumpkinseed,122,38,North
+3582,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,125,38,South
+348,7/28/2015,Seine,Gull Bay,Yellow Perch,150,38,North
+3536,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,120,39,South
+3402,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,121,39,South
+3572,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,121,39,South
+3352,7/24/2019,Fyke Net,English Brook,Pumpkinseed,123,39,South
+3377,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,124,39,South
+895,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,130,39,South
+496,7/29/2015,Seine,Huddle Bay,Largemouth Bass,153,39,South
+1776,6/16/2016,Fyke Net,Log Bay,Redbreast Sunfish,110,40,South
+1184,6/16/2016,Fyke Net,Huddle Bay,Bluegill,115,40,South
+1924,7/21/2016,Fyke Net,Hague Delta,Rock Bass,117,40,North
+3532,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,119,40,South
+2029,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,124,40,South
+2041,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,124,40,South
+3540,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,125,40,South
+3851,7/25/2019,Fyke Net,Huletts Landing,Redbreast Sunfish,125,40,North
+3471,7/24/2019,Fyke Net,Bixby,Rock Bass,126,40,South
+1905,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,127,40,North
+289,6/9/2015,Seine,DFWI,Rock Bass,129,40,South
+412,7/28/2015,Seine,Hague Bay,Pumpkinseed,130,40,North
+449,7/28/2015,Seine,Smith Bay,Pumpkinseed,130,40,North
+460,7/28/2015,Seine,Smith Bay,Pumpkinseed,130,40,North
+478,7/29/2015,Gill Net,North Dome,Pumpkinseed,130,40,South
+1117,6/16/2016,Fyke Net,Basin Bay,Rock Bass,130,40,South
+3031,6/27/2019,Fyke Net,Bixby,Pumpkinseed,130,40,South
+3108,7/2/2019,Fyke Net,Paradise Bay,Bluegill,132,40,Narrows
+2119,7/22/2016,Fyke Net,NW Bay Brook,Yellow Perch,135,40,South
+1950,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,136,40,South
+1960,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,137,40,South
+2321,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,144,40,South
+464,7/28/2015,Seine,Smith Bay,Smallmouth Bass,151,40,North
+1870,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,154,40,Narrows
+1932,7/21/2016,Fyke Net,Hague Delta,Smallmouth Bass,155.6,40,North
+1865,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,156,40,Narrows
+1883,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,158,40,Narrows
+3350,7/24/2019,Fyke Net,English Brook,Pumpkinseed,119,41,South
+3577,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,125,41,South
+3792,7/25/2019,Fyke Net,Huletts Landing,Redbreast Sunfish,125,41,North
+3064,6/28/2019,Fyke Net,Harris Bay,Rock Bass,137,41,South
+3814,7/25/2019,Fyke Net,Huletts Landing,Yellow Perch,141,41,North
+3332,7/24/2019,Fyke Net,English Brook,Pumpkinseed,121,42,South
+317,7/28/2015,Seine,Gull Bay,Pumpkinseed,129,42,North
+3564,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,130,42,South
+451,7/28/2015,Seine,Smith Bay,Pumpkinseed,133,42,North
+310,7/28/2015,Seine,Gull Bay,Pumpkinseed,135,42,North
+3470,7/24/2019,Fyke Net,Bixby,Rock Bass,126,43,South
+1043,6/15/2016,Fyke Net,NW Bay Brook,Pumpkinseed,127,43,South
+3418,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,131,43,South
+357,7/28/2015,Seine,Hague Bay,Pumpkinseed,132,43,North
+4074,7/25/2019,Fyke Net,Ticonderoga,Bluegill,135,43,North
+3338,7/24/2019,Fyke Net,English Brook,Pumpkinseed,122,44,South
+3345,7/24/2019,Fyke Net,English Brook,Pumpkinseed,124,44,South
+355,7/28/2015,Seine,Hague Bay,Pumpkinseed,128,44,North
+3417,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,130,44,South
+3738,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,130,44,North
+378,7/28/2015,Seine,Hague Bay,Pumpkinseed,131,44,North
+360,7/28/2015,Seine,Hague Bay,Pumpkinseed,132,44,North
+372,7/28/2015,Seine,Hague Bay,Pumpkinseed,132,44,North
+375,7/28/2015,Seine,Hague Bay,Pumpkinseed,132,44,North
+2984,6/27/2019,Fyke Net,Northwest Bay,Pumpkinseed,140,44,South
+2112,7/22/2016,Fyke Net,NW Bay Brook,Pumpkinseed,125,45,South
+2035,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,126,45,South
+1052,6/15/2016,Gill Net,Tongue Mountain,Pumpkinseed,129,45,Narrows
+385,7/28/2015,Seine,Hague Bay,Pumpkinseed,133,45,North
+535,7/29/2015,Seine,LI Camp,Longear Sunfish,133,45,South
+2319,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,133,45,South
+454,7/28/2015,Seine,Smith Bay,Pumpkinseed,140,45,North
+2311,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,146,45,South
+2323,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,147,45,South
+3348,7/24/2019,Fyke Net,English Brook,Pumpkinseed,130,46,South
+4075,7/25/2019,Fyke Net,Ticonderoga,Redbreast Sunfish,130,46,North
+359,7/28/2015,Seine,Hague Bay,Pumpkinseed,132,46,North
+3370,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,135,46,South
+3657,7/25/2019,Fyke Net,Huletts Landing,Redbreast Sunfish,136,46,North
+3560,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,138,46,South
+4018,7/25/2019,Fyke Net,Hague,Yellow Perch,160,46,North
+3103,7/2/2019,Fyke Net,Paradise Bay,Pumpkinseed,136,47,Narrows
+3077,6/28/2019,Fyke Net,Harris Bay,Bluegill,139,47,South
+3333,7/24/2019,Fyke Net,English Brook,Pumpkinseed,122,48,South
+422,7/28/2015,Seine,Hague Bay,Pumpkinseed,125,48,North
+3488,7/24/2019,Fyke Net,Bixby,Rock Bass,130,48,South
+3421,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,134,48,South
+349,7/28/2015,Seine,Gull Bay,Yellow Perch,169,48,North
+415,7/28/2015,Seine,Hague Bay,Pumpkinseed,133,49,North
+4066,7/25/2019,Fyke Net,Ticonderoga,Bluegill,150,49,North
+3104,7/2/2019,Fyke Net,Paradise Bay,Yellow Bullhead,173,49,Narrows
+431,7/28/2015,Seine,Hague Bay,Pumpkinseed,85,50,North
+1955,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,106,50,South
+1782,6/17/2016,Gill Net,French Point,Rock Bass,112,50,Narrows
+1954,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,121,50,South
+1963,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,121,50,South
+1976,7/22/2016,Fyke Net,Bear Point,Rock Bass,123,50,South
+1989,7/22/2016,Fyke Net,Bear Point,Smallmouth Bass,123,50,South
+3361,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,128,50,South
+383,7/28/2015,Seine,Hague Bay,Pumpkinseed,130,50,North
+387,7/28/2015,Seine,Hague Bay,Pumpkinseed,130,50,North
+3327,7/24/2019,Fyke Net,English Brook,Pumpkinseed,130,50,South
+1964,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,132,50,South
+3544,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,132,50,South
+480,7/29/2015,Gill Net,North Dome,Rock Bass,133,50,South
+353,7/28/2015,Seine,Hague Bay,Pumpkinseed,135,50,North
+354,7/28/2015,Seine,Hague Bay,Pumpkinseed,135,50,North
+570,7/29/2015,Seine,LI Camp,Pumpkinseed,135,50,South
+313,7/28/2015,Seine,Gull Bay,Pumpkinseed,138,50,North
+1175,6/16/2016,Fyke Net,Finkle Brook,Rock Bass,138,50,South
+855,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,139,50,South
+867,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,141,50,South
+2308,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,146,50,South
+2316,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,149,50,South
+2325,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,152,50,South
+1898,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,152.4,50,North
+1897,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,155.6,50,North
+1875,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,164,50,Narrows
+1879,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,179,50,Narrows
+3424,7/24/2019,Fyke Net,Bixby,Redbreast Sunfish,134,51,South
+897,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,135,52,South
+3011,6/27/2019,Fyke Net,Bixby,Pumpkinseed,135,52,South
+870,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,140,52,South
+3109,7/2/2019,Fyke Net,Paradise Bay,Rock Bass,140,52,Narrows
+413,7/28/2015,Seine,Hague Bay,Pumpkinseed,134,53,North
+3478,7/24/2019,Fyke Net,Bixby,Smallmouth Bass,155,53,South
+3659,7/25/2019,Fyke Net,Huletts Landing,Yellow Perch,160,53,North
+4042,7/25/2019,Fyke Net,Hague,Pumpkinseed,130,54,North
+3617,7/25/2019,Fyke Net,Paradise Bay,Pumpkinseed,134,54,Narrows
+3468,7/24/2019,Fyke Net,Bixby,Pumpkinseed,135,54,South
+3580,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,138,54,South
+1056,6/15/2016,Gill Net,Tongue Mountain,Rock Bass,139,54,Narrows
+3078,6/28/2019,Fyke Net,Harris Bay,Bluegill,139,54,South
+3133,7/2/2019,Fyke Net,Huletts Landing,Pumpkinseed,140,54,North
+3464,7/24/2019,Fyke Net,Bixby,Pumpkinseed,129,55,South
+1907,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,130,55,North
+481,7/29/2015,Gill Net,North Dome,Rock Bass,138,55,South
+2146,7/22/2016,Gill Net,Dome Island,Rock Bass,145,55,South
+2313,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,147,55,South
+4034,7/25/2019,Fyke Net,Hague,Rock Bass,147,55,North
+300,6/10/2015,Seine,Huddle Bay,Yellow Perch,155,55,South
+3056,6/28/2019,Fyke Net,English Brook,Yellow Perch,163,55,South
+1920,7/21/2016,Fyke Net,Hague Delta,Rock Bass,168.3,55,North
+3004,6/27/2019,Fyke Net,Bixby,Pumpkinseed,131,56,South
+3050,6/28/2019,Fyke Net,English Brook,Pumpkinseed,137,56,South
+3066,6/28/2019,Fyke Net,Harris Bay,Pumpkinseed,139,56,South
+3071,6/28/2019,Fyke Net,Harris Bay,Bluegill,145,56,South
+397,7/28/2015,Seine,Hague Bay,Pumpkinseed,130,57,North
+426,7/28/2015,Seine,Hague Bay,Pumpkinseed,140,57,North
+3032,6/27/2019,Fyke Net,Bixby,Pumpkinseed,143,57,South
+393,7/28/2015,Seine,Hague Bay,Pumpkinseed,130,58,North
+3438,7/24/2019,Fyke Net,Bixby,Pumpkinseed,134,58,South
+479,7/29/2015,Gill Net,North Dome,Rock Bass,140,58,South
+3768,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,140,58,North
+3696,7/25/2019,Fyke Net,Huletts Landing,Rock Bass,141,58,North
+3820,7/25/2019,Fyke Net,Huletts Landing,Redbreast Sunfish,142,58,North
+3904,7/25/2019,Fyke Net,Hague,Yellow Perch,167,58,North
+3380,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,135,59,South
+3476,7/24/2019,Fyke Net,Bixby,Redbreast Sunfish,140,59,South
+1781,6/17/2016,Gill Net,French Point,Rock Bass,124,60,Narrows
+2290,6/15/2017,E-Fishing,NW Bay Delta,Pumpkinseed,128,60,South
+1953,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,132,60,South
+1921,7/21/2016,Fyke Net,Hague Delta,Rock Bass,136,60,North
+1906,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,138,60,North
+3341,7/24/2019,Fyke Net,English Brook,Pumpkinseed,139,60,South
+1767,6/16/2016,Fyke Net,Log Bay,Pumpkinseed,140,60,South
+3132,7/2/2019,Fyke Net,Huletts Landing,Redbreast Sunfish,140,60,North
+246,6/9/2015,Seine,DFWI,Bluegill,141,60,South
+3404,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,141,60,South
+1766,6/16/2016,Fyke Net,Log Bay,Pumpkinseed,142,60,South
+376,7/28/2015,Seine,Hague Bay,Pumpkinseed,145,60,North
+564,7/29/2015,Seine,LI Camp,Pumpkinseed,145,60,South
+1183,6/16/2016,Fyke Net,Huddle Bay,Bluegill,145,60,South
+1958,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,147,60,South
+3744,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,149,60,North
+2322,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,152,60,South
+2324,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,155,60,South
+1899,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,155.6,60,North
+2320,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,162,60,South
+1887,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,164,60,Narrows
+2318,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,164,60,South
+3652,7/25/2019,Fyke Net,Huletts Landing,Yellow Perch,170,60,North
+1918,7/21/2016,Fyke Net,Hague Delta,Rock Bass,171.5,60,North
+1882,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,173,60,Narrows
+1877,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,176,60,Narrows
+1818,6/17/2016,Gill Net,French Point,Yellow Perch,178,60,Narrows
+1891,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,188,60,Narrows
+1931,7/21/2016,Fyke Net,Hague Delta,Smallmouth Bass,193.7,60,North
+3729,7/25/2019,Fyke Net,Huletts Landing,Redbreast Sunfish,135,61,North
+3780,7/25/2019,Fyke Net,Huletts Landing,Rock Bass,141,61,North
+3412,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,145,61,South
+3849,7/25/2019,Fyke Net,Huletts Landing,Rock Bass,145,61,North
+920,6/15/2016,Fyke Net,LG Area 46,Redbreast Sunfish,146,61,South
+3574,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,145,62,South
+3458,7/24/2019,Fyke Net,Bixby,Pumpkinseed,149,62,South
+2981,6/27/2019,Fyke Net,Northwest Bay,Pumpkinseed,150,62,South
+301,6/10/2015,Seine,Huddle Bay,Yellow Perch,159,62,South
+3474,7/24/2019,Fyke Net,Bixby,Pumpkinseed,139,63,South
+3467,7/24/2019,Fyke Net,Bixby,Pumpkinseed,146,63,South
+3442,7/24/2019,Fyke Net,Bixby,Pumpkinseed,145,64,South
+3436,7/24/2019,Fyke Net,Bixby,Pumpkinseed,148,64,South
+3430,7/24/2019,Fyke Net,Bixby,Redbreast Sunfish,159,64,South
+476,7/29/2015,Gill Net,North Dome,Pumpkinseed,145,65,South
+3392,7/24/2019,Fyke Net,Harris Bay,Rock Bass,146,65,South
+1917,7/21/2016,Fyke Net,Hague Delta,Rock Bass,171.5,65,North
+3445,7/24/2019,Fyke Net,Bixby,Pumpkinseed,140,66,South
+3018,6/27/2019,Fyke Net,Bixby,Rock Bass,147,66,South
+3502,7/24/2019,Fyke Net,Bixby,Rock Bass,150,66,South
+3081,6/28/2019,Fyke Net,Harris Bay,Pumpkinseed,151,66,South
+3452,7/24/2019,Fyke Net,Bixby,Pumpkinseed,145,67,South
+3500,7/24/2019,Fyke Net,Bixby,Redbreast Sunfish,145,67,South
+860,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,163,67,South
+4025,7/25/2019,Fyke Net,Hague,Rock Bass,195,67,North
+3537,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,141,68,South
+3569,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,145,68,South
+3475,7/24/2019,Fyke Net,Bixby,Redbreast Sunfish,146,68,South
+3480,7/24/2019,Fyke Net,Bixby,Pumpkinseed,146,68,South
+3318,7/24/2019,Fyke Net,English Brook,Bluegill,149,68,South
+533,7/29/2015,Seine,LI Camp,Longear Sunfish,150,68,South
+3920,7/25/2019,Fyke Net,Hague,Rock Bass,150,68,North
+871,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,142,69,South
+3539,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,144,69,South
+3579,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,150,69,South
+3022,6/27/2019,Fyke Net,Bixby,Rock Bass,159,69,South
+3130,7/2/2019,Fyke Net,Huletts Landing,Smallmouth Bass,169,69,North
+3376,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,103,70,South
+2203,5/25/2017,Fyke Net,Finkle Brook Delta,Pumpkinseed,135,70,South
+2111,7/22/2016,Fyke Net,NW Bay Brook,Pumpkinseed,136,70,South
+3373,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,140,70,South
+1962,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,142,70,South
+1771,6/16/2016,Fyke Net,Log Bay,Pumpkinseed,148,70,South
+3015,6/27/2019,Fyke Net,Bixby,Rock Bass,149,70,South
+3459,7/24/2019,Fyke Net,Bixby,Redbreast Sunfish,149,70,South
+490,7/29/2015,Seine,DFWI,Pumpkinseed,150,70,South
+2317,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,153,70,South
+1961,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,163,70,South
+1895,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,168.3,70,North
+1849,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,171,70,Narrows
+1886,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,174,70,Narrows
+1911,7/21/2016,Fyke Net,Hague Delta,Rock Bass,177.8,70,North
+1890,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,181,70,Narrows
+1914,7/21/2016,Fyke Net,Hague Delta,Rock Bass,181,70,North
+3789,7/25/2019,Fyke Net,Huletts Landing,Yellow Perch,186,70,North
+1888,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,189,70,Narrows
+1889,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,194,70,Narrows
+1928,7/21/2016,Fyke Net,Hague Delta,Smallmouth Bass,196.9,70,North
+3389,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,146,71,South
+3407,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,149,71,South
+3405,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,150,71,South
+3026,6/27/2019,Fyke Net,Bixby,Rock Bass,152,71,South
+3411,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,152,71,South
+3107,7/2/2019,Fyke Net,Paradise Bay,Rock Bass,170,72,Narrows
+1064,6/15/2016,Gill Net,Tongue Mountain,Yellow Bullhead,207,72,Narrows
+3461,7/24/2019,Fyke Net,Bixby,Pumpkinseed,142,73,South
+3455,7/24/2019,Fyke Net,Bixby,Pumpkinseed,150,73,South
+3924,7/25/2019,Fyke Net,Hague,Bluegill,151,73,North
+2995,6/27/2019,Fyke Net,Northwest Bay,White Sucker,194,73,South
+3448,7/24/2019,Fyke Net,Bixby,Pumpkinseed,145,74,South
+849,6/15/2016,Fyke Net,LG Area 46,Bluegill,149,74,South
+3009,6/27/2019,Fyke Net,Bixby,Pumpkinseed,155,74,South
+3446,7/24/2019,Fyke Net,Bixby,Redbreast Sunfish,162,74,South
+2145,7/22/2016,Gill Net,Dome Island,Rock Bass,139,75,South
+2113,7/22/2016,Fyke Net,NW Bay Brook,Pumpkinseed,141,75,South
+2116,7/22/2016,Fyke Net,NW Bay Brook,Redbreast Sunfish,149,75,South
+3123,7/2/2019,Fyke Net,Huletts Landing,Pumpkinseed,160,75,North
+298,6/10/2015,Seine,Huddle Bay,Yellow Perch,178,75,South
+299,6/10/2015,Seine,Huddle Bay,Yellow Perch,182,75,South
+3460,7/24/2019,Fyke Net,Bixby,Pumpkinseed,143,76,South
+4020,7/25/2019,Fyke Net,Hague,Pumpkinseed,149,76,North
+3433,7/24/2019,Fyke Net,Bixby,Pumpkinseed,150,76,South
+3043,6/28/2019,Fyke Net,English Brook,Rock Bass,153,76,South
+3378,7/24/2019,Fyke Net,Harris Bay,Rock Bass,155,76,South
+347,7/28/2015,Seine,Gull Bay,Yellow Perch,191,76,North
+3062,6/28/2019,Fyke Net,Harris Bay,Smallmouth Bass,195,76,South
+3477,7/24/2019,Fyke Net,Bixby,Pumpkinseed,145,77,South
+3342,7/24/2019,Fyke Net,English Brook,Bluegill,150,77,South
+3386,7/24/2019,Fyke Net,Harris Bay,Rock Bass,161,77,South
+3073,6/28/2019,Fyke Net,Harris Bay,Redbreast Sunfish,170,77,South
+3076,6/28/2019,Fyke Net,Harris Bay,Rock Bass,171,77,South
+3111,7/2/2019,Fyke Net,Paradise Bay,Yellow Bullhead,180,77,Narrows
+3679,7/25/2019,Fyke Net,Huletts Landing,Yellow Perch,190,77,North
+3336,7/24/2019,Fyke Net,English Brook,Rock Bass,150,78,South
+4070,7/25/2019,Fyke Net,Ticonderoga,Redbreast Sunfish,161,78,North
+600,7/30/2015,Gill Net,Sawmill Bay,Yellow Perch,182,78,South
+2989,6/27/2019,Fyke Net,Northwest Bay,Yellow Perch,194,78,South
+845,6/15/2016,Fyke Net,LG Area 46,Bluegill,160,79,South
+3655,7/25/2019,Fyke Net,Huletts Landing,Redbreast Sunfish,160,79,North
+302,6/10/2015,Seine,Huddle Bay,Yellow Perch,173,79,South
+3112,7/2/2019,Fyke Net,Paradise Bay,Yellow Bullhead,190,79,Narrows
+287,6/9/2015,Seine,DFWI,Pumpkinseed,139,80,South
+2182,5/25/2017,Fyke Net,NW Bay Delta,Pumpkinseed,145,80,South
+1892,7/21/2016,Fyke Net,Hague Delta,Bluegill,146,80,North
+1983,7/22/2016,Fyke Net,Bear Point,Rock Bass,149,80,South
+362,7/28/2015,Seine,Hague Bay,Pumpkinseed,150,80,North
+2004,7/22/2016,Fyke Net,Finkle Brook Delta,Bluegill,150,80,South
+267,6/9/2015,Seine,DFWI,Pumpkinseed,152,80,South
+1972,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,153,80,South
+1923,7/21/2016,Fyke Net,Hague Delta,Rock Bass,154,80,North
+1986,7/22/2016,Fyke Net,Bear Point,Smallmouth Bass,155,80,South
+4062,7/25/2019,Fyke Net,Ticonderoga,Redbreast Sunfish,158,80,North
+3408,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,161,80,South
+1998,7/22/2016,Fyke Net,Bear Point,Yellow Bullhead,168,80,South
+2188,5/25/2017,Fyke Net,NW Bay Delta,Yellow Bullhead,170,80,South
+2307,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,171,80,South
+1894,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,174.6,80,North
+1116,6/16/2016,Fyke Net,Basin Bay,Rock Bass,178,80,South
+2177,7/22/2016,Gill Net,Dome Island,Yellow Perch,188,80,South
+598,7/30/2015,Gill Net,Sawmill Bay,Yellow Perch,195,80,South
+1786,6/17/2016,Gill Net,French Point,Yellow Perch,200,80,Narrows
+1874,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,212,80,Narrows
+3072,6/28/2019,Fyke Net,Harris Bay,Redbreast Sunfish,165,81,South
+1063,6/15/2016,Gill Net,Tongue Mountain,Yellow Bullhead,184,81,Narrows
+3075,6/28/2019,Fyke Net,Harris Bay,Bluegill,148,82,South
+3543,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,151,82,South
+3431,7/24/2019,Fyke Net,Bixby,Pumpkinseed,156,82,South
+370,7/28/2015,Seine,Hague Bay,Pumpkinseed,157,82,North
+3024,6/27/2019,Fyke Net,Bixby,Pumpkinseed,165,82,South
+4071,7/25/2019,Fyke Net,Ticonderoga,Bluegill,153,84,North
+3013,6/27/2019,Fyke Net,Bixby,Redbreast Sunfish,158,84,South
+3122,7/2/2019,Fyke Net,Huletts Landing,Smallmouth Bass,195,84,North
+3100,7/2/2019,Fyke Net,Paradise Bay,Yellow Bullhead,200,84,Narrows
+290,6/9/2015,Seine,DFWI,Rock Bass,149,85,South
+3439,7/24/2019,Fyke Net,Bixby,Pumpkinseed,154,85,South
+4069,7/25/2019,Fyke Net,Ticonderoga,Rock Bass,156,85,North
+3023,6/27/2019,Fyke Net,Bixby,Pumpkinseed,165,85,South
+484,7/29/2015,Gill Net,North Dome,Smallmouth Bass,175,85,South
+1046,6/15/2016,Fyke Net,NW Bay Brook,Rock Bass,158,86,South
+3363,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,158,86,South
+3379,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,160,86,South
+3449,7/24/2019,Fyke Net,Bixby,Pumpkinseed,160,86,South
+3453,7/24/2019,Fyke Net,Bixby,Pumpkinseed,161,86,South
+3033,6/27/2019,Fyke Net,Bixby,Rock Bass,163,86,South
+3419,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,163,87,South
+3129,7/2/2019,Fyke Net,Huletts Landing,Redbreast Sunfish,164,88,North
+3384,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,170,88,South
+3016,6/27/2019,Fyke Net,Bixby,Pumpkinseed,155,89,South
+3450,7/24/2019,Fyke Net,Bixby,Pumpkinseed,165,89,South
+1761,6/16/2016,Fyke Net,Huddle Bay,Yellow Perch,91,90,South
+275,6/9/2015,Seine,DFWI,Pumpkinseed,152,90,South
+305,6/10/2015,Seine,Shelving Rock,Pumpkinseed,153,90,South
+3335,7/24/2019,Fyke Net,English Brook,Rock Bass,155,90,South
+358,7/28/2015,Seine,Hague Bay,Pumpkinseed,160,90,North
+4046,7/25/2019,Fyke Net,Hague,Redbreast Sunfish,160,90,North
+1975,7/22/2016,Fyke Net,Bear Point,Rock Bass,162,90,South
+1208,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,163,90,South
+2104,7/22/2016,Fyke Net,Finkle Brook Delta,Rock Bass,164,90,South
+1952,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,165,90,South
+3035,6/27/2019,Fyke Net,Bixby,Pumpkinseed,165,90,South
+1925,7/21/2016,Fyke Net,Hague Delta,Rock Bass,166,90,North
+1965,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,166,90,South
+3443,7/24/2019,Fyke Net,Bixby,Pumpkinseed,170,90,South
+1935,7/21/2016,Fyke Net,Hague Delta,Smallmouth Bass,180,90,North
+1896,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,181,90,North
+1903,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,181,90,North
+1858,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,187,90,Narrows
+485,7/29/2015,Gill Net,North Dome,Smallmouth Bass,190,90,South
+602,7/30/2015,Gill Net,Sawmill Bay,Yellow Perch,195,90,South
+1842,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,196,90,Narrows
+1840,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,201,90,Narrows
+1881,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,206,90,Narrows
+1839,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,208,90,Narrows
+1827,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,209,90,Narrows
+1856,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,211,90,Narrows
+1867,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,212,90,Narrows
+1929,7/21/2016,Fyke Net,Hague Delta,Smallmouth Bass,215.9,90,North
+1835,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,216,90,Narrows
+3030,6/27/2019,Fyke Net,Bixby,Pumpkinseed,164,91,South
+3558,7/24/2019,Fyke Net,Northwest Bay,Yellow Bullhead,192,91,South
+3767,7/25/2019,Fyke Net,Huletts Landing,Pumpkinseed,161,92,North
+3440,7/24/2019,Fyke Net,Bixby,Pumpkinseed,165,92,South
+3398,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,169,92,South
+3323,7/24/2019,Fyke Net,English Brook,Rock Bass,151,93,South
+3611,7/25/2019,Fyke Net,Paradise Bay,Rock Bass,168,93,Narrows
+1045,6/15/2016,Fyke Net,NW Bay Brook,Rock Bass,161,94,South
+3068,6/28/2019,Fyke Net,Harris Bay,Rock Bass,185,94,South
+3057,6/28/2019,Fyke Net,English Brook,Rock Bass,179,95,South
+538,7/29/2015,Seine,LI Camp,Largemouth Bass,191,95,South
+1930,7/21/2016,Fyke Net,Hague Delta,Smallmouth Bass,215.9,95,North
+3058,6/28/2019,Fyke Net,English Brook,Yellow Perch,219,96,South
+3025,6/27/2019,Fyke Net,Bixby,Pumpkinseed,161,97,South
+3387,7/24/2019,Fyke Net,Harris Bay,Bluegill,165,97,South
+4083,7/25/2019,Fyke Net,Ticonderoga,Redbreast Sunfish,166,97,North
+3322,7/24/2019,Fyke Net,English Brook,Bluegill,160,98,South
+3441,7/24/2019,Fyke Net,Bixby,Pumpkinseed,168,98,South
+3465,7/24/2019,Fyke Net,Bixby,Redbreast Sunfish,170,98,South
+3074,6/28/2019,Fyke Net,Harris Bay,Rock Bass,190,98,South
+3069,6/28/2019,Fyke Net,Harris Bay,Pumpkinseed,170,99,South
+3375,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,174,99,South
+282,6/9/2015,Seine,DFWI,Pumpkinseed,150,100,South
+288,6/9/2015,Seine,DFWI,Pumpkinseed,150,100,South
+278,6/9/2015,Seine,DFWI,Pumpkinseed,153,100,South
+2288,6/15/2017,E-Fishing,NW Bay Delta,Pumpkinseed,154,100,South
+1053,6/15/2016,Gill Net,Tongue Mountain,Rock Bass,155,100,Narrows
+2002,7/22/2016,Fyke Net,Finkle Brook Delta,Bluegill,159,100,South
+3014,6/27/2019,Fyke Net,Bixby,Pumpkinseed,160,100,South
+1209,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,165,100,South
+2105,7/22/2016,Fyke Net,Finkle Brook Delta,Rock Bass,165,100,South
+2102,7/22/2016,Fyke Net,Finkle Brook Delta,Rock Bass,166,100,South
+4065,7/25/2019,Fyke Net,Ticonderoga,Redbreast Sunfish,167,100,North
+922,6/15/2016,Fyke Net,LG Area 46,Redbreast Sunfish,168,100,South
+1111,6/16/2016,Fyke Net,Basin Bay,Rock Bass,168,100,South
+3045,6/28/2019,Fyke Net,English Brook,Rock Bass,169,100,South
+3454,7/24/2019,Fyke Net,Bixby,Pumpkinseed,170,100,South
+4067,7/25/2019,Fyke Net,Ticonderoga,Redbreast Sunfish,170,100,North
+3027,6/27/2019,Fyke Net,Bixby,Pumpkinseed,173,100,South
+2979,6/27/2019,Fyke Net,Northwest Bay,Pumpkinseed,175,100,South
+3021,6/27/2019,Fyke Net,Bixby,Pumpkinseed,175,100,South
+303,6/10/2015,Seine,Huddle Bay,Yellow Perch,182,100,South
+2300,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,183,100,South
+2154,7/22/2016,Gill Net,Dome Island,Smallmouth Bass,185,100,South
+1997,7/22/2016,Fyke Net,Bear Point,Yellow Bullhead,191,100,South
+1802,6/17/2016,Gill Net,French Point,Yellow Perch,192,100,Narrows
+2153,7/22/2016,Gill Net,Dome Island,Smallmouth Bass,192,100,South
+1915,7/21/2016,Fyke Net,Hague Delta,Rock Bass,193.7,100,North
+482,7/29/2015,Gill Net,North Dome,Smallmouth Bass,194,100,South
+1796,6/17/2016,Gill Net,French Point,Yellow Perch,200,100,Narrows
+3550,7/24/2019,Fyke Net,Northwest Bay,Yellow Perch,200,100,South
+1791,6/17/2016,Gill Net,French Point,Yellow Perch,202,100,Narrows
+1841,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,204,100,Narrows
+1854,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,206,100,Narrows
+1798,6/17/2016,Gill Net,French Point,Yellow Perch,207,100,Narrows
+1866,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,210,100,Narrows
+1830,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,211,100,Narrows
+1878,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,211,100,Narrows
+1844,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,212,100,Narrows
+1852,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,212,100,Narrows
+1832,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,215,100,Narrows
+1933,7/21/2016,Fyke Net,Hague Delta,Smallmouth Bass,215.9,100,North
+1831,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,216,100,Narrows
+1862,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,217,100,Narrows
+1872,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,219,100,Narrows
+1817,6/17/2016,Gill Net,French Point,Yellow Perch,221,100,Narrows
+3359,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,165,101,South
+918,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,168,101,South
+3414,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,170,101,South
+1044,6/15/2016,Fyke Net,NW Bay Brook,Redbreast Sunfish,180,101,South
+368,7/28/2015,Seine,Hague Bay,Pumpkinseed,168,102,North
+3428,7/24/2019,Fyke Net,Bixby,Pumpkinseed,176,102,South
+351,7/28/2015,Seine,Gull Bay,Yellow Perch,217,102,North
+3463,7/24/2019,Fyke Net,Bixby,Pumpkinseed,160,103,South
+4029,7/25/2019,Fyke Net,Hague,Pumpkinseed,160,103,North
+4072,7/25/2019,Fyke Net,Ticonderoga,Redbreast Sunfish,171,103,North
+4027,7/25/2019,Fyke Net,Hague,Rock Bass,172,103,North
+3923,7/25/2019,Fyke Net,Hague,Rock Bass,165,104,North
+3563,7/24/2019,Fyke Net,Northwest Bay,Rock Bass,179,104,South
+3498,7/24/2019,Fyke Net,Bixby,Redbreast Sunfish,180,104,South
+3530,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,180,104,South
+1908,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,155,105,North
+489,7/29/2015,Seine,DFWI,Pumpkinseed,170,105,South
+3362,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,175,105,South
+3029,6/27/2019,Fyke Net,Bixby,Pumpkinseed,180,105,South
+2175,7/22/2016,Gill Net,Dome Island,Yellow Perch,213,105,South
+2159,7/22/2016,Gill Net,Dome Island,Yellow Perch,214,105,South
+1047,6/15/2016,Fyke Net,NW Bay Brook,Rock Bass,160,106,South
+3535,7/24/2019,Fyke Net,Northwest Bay,Rock Bass,169,106,South
+3457,7/24/2019,Fyke Net,Bixby,Pumpkinseed,170,106,South
+4023,7/25/2019,Fyke Net,Hague,Rock Bass,171,106,North
+3456,7/24/2019,Fyke Net,Bixby,Pumpkinseed,186,106,South
+3437,7/24/2019,Fyke Net,Bixby,Pumpkinseed,165,107,South
+3131,7/2/2019,Fyke Net,Huletts Landing,Smallmouth Bass,213,108,North
+3573,7/24/2019,Fyke Net,Northwest Bay,Pumpkinseed,165,109,South
+3385,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,175,109,South
+270,6/9/2015,Seine,DFWI,Pumpkinseed,165,110,South
+1203,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,165,110,South
+1206,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,165,110,South
+265,6/9/2015,Seine,DFWI,Pumpkinseed,170,110,South
+1772,6/16/2016,Fyke Net,Log Bay,Pumpkinseed,170,110,South
+1943,7/22/2016,Fyke Net,Bear Point,Pumpkinseed,170,110,South
+3065,6/28/2019,Fyke Net,Harris Bay,Bluegill,172,110,South
+1762,6/16/2016,Fyke Net,Log Bay,Bluegill,175,110,South
+2978,6/27/2019,Fyke Net,Northwest Bay,Rock Bass,175,110,South
+296,6/9/2015,Seine,DFWI,Yellow Perch,186,110,South
+297,6/10/2015,Seine,Huddle Bay,Yellow Perch,190,110,South
+1893,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,190.5,110,North
+295,6/9/2015,Seine,DFWI,Yellow Perch,192,110,South
+2310,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,195,110,South
+2155,7/22/2016,Gill Net,Dome Island,Smallmouth Bass,196,110,South
+2165,7/22/2016,Gill Net,Dome Island,Yellow Perch,196,110,South
+1811,6/17/2016,Gill Net,French Point,Yellow Perch,197,110,Narrows
+1806,6/17/2016,Gill Net,French Point,Yellow Perch,201,110,Narrows
+2312,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,205,110,South
+1859,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,206,110,Narrows
+1121,6/16/2016,Fyke Net,Basin Bay,Yellow Perch,208,110,South
+1797,6/17/2016,Gill Net,French Point,Yellow Perch,209,110,Narrows
+1805,6/17/2016,Gill Net,French Point,Yellow Perch,209,110,Narrows
+1829,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,212,110,Narrows
+1787,6/17/2016,Gill Net,French Point,Yellow Perch,213,110,Narrows
+2164,7/22/2016,Gill Net,Dome Island,Yellow Perch,213,110,South
+1848,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,216,110,Narrows
+1838,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,217,110,Narrows
+1834,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,219,110,Narrows
+1845,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,219,110,Narrows
+1833,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,220,110,Narrows
+1864,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,230,110,Narrows
+1861,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,232,110,Narrows
+3390,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,182,112,South
+3381,7/24/2019,Fyke Net,Harris Bay,Rock Bass,170,113,South
+3382,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,179,113,South
+3017,6/27/2019,Fyke Net,Bixby,Pumpkinseed,170,114,South
+2163,7/22/2016,Gill Net,Dome Island,Yellow Perch,114,115,South
+283,6/9/2015,Seine,DFWI,Pumpkinseed,159,115,South
+1054,6/15/2016,Gill Net,Tongue Mountain,Rock Bass,175,115,Narrows
+3434,7/24/2019,Fyke Net,Bixby,Pumpkinseed,175,115,South
+2117,7/22/2016,Fyke Net,NW Bay Brook,Rock Bass,182,115,South
+540,7/29/2015,Seine,LI Camp,Largemouth Bass,185,115,South
+483,7/29/2015,Gill Net,North Dome,Smallmouth Bass,195,115,South
+2152,7/22/2016,Gill Net,Dome Island,Smallmouth Bass,195,115,South
+488,7/29/2015,Gill Net,West Dome,Smallmouth Bass,200,115,South
+2172,7/22/2016,Gill Net,Dome Island,Yellow Perch,210,115,South
+3007,6/27/2019,Fyke Net,Bixby,Pumpkinseed,175,116,South
+3391,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,180,116,South
+601,7/30/2015,Gill Net,Sawmill Bay,Yellow Perch,214,116,South
+284,6/9/2015,Seine,DFWI,Pumpkinseed,150,118,South
+274,6/9/2015,Seine,DFWI,Pumpkinseed,162,118,South
+921,6/15/2016,Fyke Net,LG Area 46,Redbreast Sunfish,170,118,South
+4063,7/25/2019,Fyke Net,Ticonderoga,Pumpkinseed,172,118,North
+498,7/29/2015,Seine,Huddle Bay,Pumpkinseed,174,118,South
+3028,6/27/2019,Fyke Net,Bixby,Pumpkinseed,175,118,South
+923,6/15/2016,Fyke Net,LG Area 46,Redbreast Sunfish,179,118,South
+4036,7/25/2019,Fyke Net,Hague,Rock Bass,179,118,North
+3124,7/2/2019,Fyke Net,Huletts Landing,Rock Bass,180,119,North
+2983,6/27/2019,Fyke Net,Northwest Bay,Yellow Bullhead,190,119,South
+1204,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,128,120,South
+277,6/9/2015,Seine,DFWI,Pumpkinseed,154,120,South
+285,6/9/2015,Seine,DFWI,Pumpkinseed,155,120,South
+1957,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,159,120,South
+271,6/9/2015,Seine,DFWI,Pumpkinseed,160,120,South
+1131,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,160,120,South
+1075,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,169,120,South
+1085,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,170,120,South
+1096,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,175,120,South
+1822,6/17/2016,Gill Net,Red Rock Bay,Rock Bass,178,120,Narrows
+1941,7/22/2016,Fyke Net,Bear Point,Pumpkinseed,179,120,South
+1123,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,180,120,South
+4081,7/25/2019,Fyke Net,Ticonderoga,Redbreast Sunfish,180,120,North
+1980,7/22/2016,Fyke Net,Bear Point,Rock Bass,183,120,South
+1104,6/16/2016,Fyke Net,Basin Bay,Rock Bass,185,120,South
+1115,6/16/2016,Fyke Net,Basin Bay,Rock Bass,190,120,South
+1109,6/16/2016,Fyke Net,Basin Bay,Rock Bass,195,120,South
+256,6/9/2015,Seine,DFWI,Largemouth Bass,198,120,South
+257,6/9/2015,Seine,DFWI,Largemouth Bass,198,120,South
+1810,6/17/2016,Gill Net,French Point,Yellow Perch,206,120,Narrows
+2162,7/22/2016,Gill Net,Dome Island,Yellow Perch,210,120,South
+2315,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,210,120,South
+1790,6/17/2016,Gill Net,French Point,Yellow Perch,211,120,Narrows
+1793,6/17/2016,Gill Net,French Point,Yellow Perch,212,120,Narrows
+1803,6/17/2016,Gill Net,French Point,Yellow Perch,215,120,Narrows
+1800,6/17/2016,Gill Net,French Point,Yellow Perch,216,120,Narrows
+1788,6/17/2016,Gill Net,French Point,Yellow Perch,217,120,Narrows
+1836,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,218,120,Narrows
+1809,6/17/2016,Gill Net,French Point,Yellow Perch,220,120,Narrows
+1843,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,220,120,Narrows
+1792,6/17/2016,Gill Net,French Point,Yellow Perch,221,120,Narrows
+1846,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,222,120,Narrows
+1876,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,222,120,Narrows
+2171,7/22/2016,Gill Net,Dome Island,Yellow Perch,223,120,South
+1837,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,229,120,Narrows
+1850,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,230,120,Narrows
+3413,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,183,121,South
+3383,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,175,122,South
+1055,6/15/2016,Gill Net,Tongue Mountain,Rock Bass,178,122,Narrows
+3325,7/24/2019,Fyke Net,English Brook,Pumpkinseed,179,122,South
+1813,6/17/2016,Gill Net,French Point,Yellow Perch,212,122,Narrows
+3586,7/25/2019,Fyke Net,Paradise Bay,Bluegill,81,124,Narrows
+391,7/28/2015,Seine,Hague Bay,Pumpkinseed,175,124,North
+3426,7/24/2019,Fyke Net,Bixby,Pumpkinseed,176,124,South
+3396,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,180,124,South
+3339,7/24/2019,Fyke Net,English Brook,Yellow Perch,215,124,South
+3585,7/25/2019,Fyke Net,Paradise Bay,Chain Pickerel,270,124,Narrows
+276,6/9/2015,Seine,DFWI,Pumpkinseed,168,125,South
+492,7/29/2015,Seine,DFWI,Yellow Perch,207,125,South
+2160,7/22/2016,Gill Net,Dome Island,Yellow Perch,211,125,South
+3012,6/27/2019,Fyke Net,Bixby,Pumpkinseed,168,126,South
+2980,6/27/2019,Fyke Net,Northwest Bay,Pumpkinseed,170,126,South
+4054,7/25/2019,Fyke Net,Hague,Rock Bass,188,126,North
+3010,6/27/2019,Fyke Net,Bixby,Pumpkinseed,179,127,South
+3406,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,180,127,South
+844,6/15/2016,Fyke Net,LG Area 46,Bluegill,184,127,South
+3368,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,180,128,South
+4037,7/25/2019,Fyke Net,Hague,Rock Bass,189,128,North
+1946,7/22/2016,Fyke Net,Bear Point,Pumpkinseed,161,130,South
+272,6/9/2015,Seine,DFWI,Pumpkinseed,166,130,South
+2034,7/22/2016,Fyke Net,Finkle Brook Delta,Pumpkinseed,173,130,South
+1073,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,174,130,South
+925,6/15/2016,Fyke Net,LG Area 46,Rock Bass,175,130,South
+2131,7/22/2016,Gill Net,Dome Island,Pumpkinseed,175,130,South
+1127,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,180,130,South
+1173,6/16/2016,Fyke Net,Finkle Brook,Rock Bass,180,130,South
+1199,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,180,130,South
+3134,7/2/2019,Fyke Net,Huletts Landing,Rock Bass,180,130,North
+3397,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,182,130,South
+3063,6/28/2019,Fyke Net,Harris Bay,Pumpkinseed,185,130,South
+1922,7/21/2016,Fyke Net,Hague Delta,Rock Bass,188,130,North
+1118,6/16/2016,Fyke Net,Basin Bay,Rock Bass,190,130,South
+1126,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,190,130,South
+1821,6/17/2016,Gill Net,Red Rock Bay,Rock Bass,195,130,Narrows
+263,6/9/2015,Seine,DFWI,Largemouth Bass,205,130,South
+260,6/9/2015,Seine,DFWI,Largemouth Bass,209,130,South
+1807,6/17/2016,Gill Net,French Point,Yellow Perch,211,130,Narrows
+2170,7/22/2016,Gill Net,Dome Island,Yellow Perch,215,130,South
+1913,7/21/2016,Fyke Net,Hague Delta,Rock Bass,215.9,130,North
+2306,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,216,130,South
+1812,6/17/2016,Gill Net,French Point,Yellow Perch,219,130,Narrows
+1884,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,220,130,Narrows
+1880,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,221,130,Narrows
+1871,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,226,130,Narrows
+1863,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,236,130,Narrows
+2123,7/22/2016,Gill Net,Dome Island,Pumpkinseed,275,130,South
+3432,7/24/2019,Fyke Net,Bixby,Pumpkinseed,196,132,South
+3051,6/28/2019,Fyke Net,English Brook,Rock Bass,197,132,South
+3429,7/24/2019,Fyke Net,Bixby,Pumpkinseed,194,133,South
+2125,7/22/2016,Gill Net,Dome Island,Pumpkinseed,186,135,South
+2176,7/22/2016,Gill Net,Dome Island,Yellow Perch,214,135,South
+3394,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,185,136,South
+491,7/29/2015,Seine,DFWI,Yellow Perch,225,136,South
+599,7/30/2015,Gill Net,Sawmill Bay,Yellow Perch,226,136,South
+3848,7/25/2019,Fyke Net,Huletts Landing,Rock Bass,185,137,North
+402,7/28/2015,Seine,Hague Bay,Pumpkinseed,182,138,North
+3008,6/27/2019,Fyke Net,Bixby,Pumpkinseed,180,139,South
+1087,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,170,140,South
+1773,6/16/2016,Fyke Net,Log Bay,Pumpkinseed,172,140,South
+1089,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,175,140,South
+2129,7/22/2016,Gill Net,Dome Island,Pumpkinseed,175,140,South
+264,6/9/2015,Seine,DFWI,Pumpkinseed,176,140,South
+1129,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,179,140,South
+1944,7/22/2016,Fyke Net,Bear Point,Pumpkinseed,179,140,South
+2198,5/25/2017,Fyke Net,Finkle Brook Delta,Pumpkinseed,179,140,South
+384,7/28/2015,Seine,Hague Bay,Pumpkinseed,184,140,North
+1205,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,185,140,South
+1099,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,188,140,South
+1112,6/16/2016,Fyke Net,Basin Bay,Rock Bass,190,140,South
+3053,6/28/2019,Fyke Net,English Brook,Pumpkinseed,196,140,South
+1902,7/21/2016,Fyke Net,Hague Delta,Pumpkinseed,203.2,140,North
+2301,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,214,140,South
+2299,6/15/2017,E-Fishing,NW Bay Delta,White Sucker,215,140,South
+3127,7/2/2019,Fyke Net,Huletts Landing,Yellow Bullhead,219,140,North
+1814,6/17/2016,Gill Net,French Point,Yellow Perch,220,140,Narrows
+1855,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,227,140,Narrows
+1853,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,228,140,Narrows
+1868,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,232,140,Narrows
+1057,6/15/2016,Gill Net,Tongue Mountain,Rock Bass,183,141,Narrows
+3399,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,184,141,South
+3374,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,185,141,South
+3060,6/28/2019,Fyke Net,Harris Bay,Pumpkinseed,190,141,South
+4031,7/25/2019,Fyke Net,Hague,Yellow Perch,230,143,North
+3125,7/2/2019,Fyke Net,Huletts Landing,Pumpkinseed,183,144,North
+3372,7/24/2019,Fyke Net,Harris Bay,Pumpkinseed,186,144,South
+3020,6/27/2019,Fyke Net,Bixby,Pumpkinseed,182,145,South
+2132,7/22/2016,Gill Net,Dome Island,Pumpkinseed,186,145,South
+2183,5/25/2017,Fyke Net,NW Bay Delta,Rock Bass,195,145,South
+292,6/9/2015,Seine,DFWI,Smallmouth Bass,212,145,South
+1934,7/21/2016,Fyke Net,Hague Delta,Smallmouth Bass,215,145,North
+3473,7/24/2019,Fyke Net,Bixby,Pumpkinseed,185,146,South
+259,6/9/2015,Seine,DFWI,Largemouth Bass,206,146,South
+3070,6/28/2019,Fyke Net,Harris Bay,Pumpkinseed,206,146,South
+3409,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,191,147,South
+4030,7/25/2019,Fyke Net,Hague,Rock Bass,186,148,North
+3360,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,194,148,South
+3435,7/24/2019,Fyke Net,Bixby,Pumpkinseed,189,149,South
+3400,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,192,149,South
+281,6/9/2015,Seine,DFWI,Pumpkinseed,160,150,South
+2144,7/22/2016,Gill Net,Dome Island,Rock Bass,165,150,South
+2147,7/22/2016,Gill Net,Dome Island,Rock Bass,171,150,South
+1198,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,176,150,South
+1088,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,178,150,South
+1074,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,180,150,South
+1202,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,180,150,South
+1207,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,180,150,South
+2140,7/22/2016,Gill Net,Dome Island,Pumpkinseed,181,150,South
+1197,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,185,150,South
+1201,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,185,150,South
+3356,7/24/2019,Fyke Net,Harris Bay,Redbreast Sunfish,190,150,South
+1784,6/17/2016,Gill Net,French Point,Yellow Bullhead,199,150,Narrows
+1823,6/17/2016,Gill Net,Red Rock Bay,Rock Bass,202,150,Narrows
+1815,6/17/2016,Gill Net,French Point,Yellow Perch,219,150,Narrows
+1801,6/17/2016,Gill Net,French Point,Yellow Perch,220,150,Narrows
+1816,6/17/2016,Gill Net,French Point,Yellow Perch,220,150,Narrows
+1794,6/17/2016,Gill Net,French Point,Yellow Perch,221,150,Narrows
+1808,6/17/2016,Gill Net,French Point,Yellow Perch,221,150,Narrows
+262,6/9/2015,Seine,DFWI,Largemouth Bass,225,150,South
+1780,6/16/2016,Fyke Net,Log Bay,Yellow Perch,225,150,South
+2977,6/27/2019,Fyke Net,Northwest Bay,Yellow Bullhead,225,150,South
+4022,7/25/2019,Fyke Net,Hague,Rock Bass,195,151,North
+3067,6/28/2019,Fyke Net,Harris Bay,Pumpkinseed,200,153,South
+4021,7/25/2019,Fyke Net,Hague,Rock Bass,200,153,North
+3326,7/24/2019,Fyke Net,English Brook,Rock Bass,200,154,South
+919,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,184,155,South
+2128,7/22/2016,Gill Net,Dome Island,Pumpkinseed,186,155,South
+1066,6/15/2016,Gill Net,Tongue Mountain,Yellow Bullhead,203,155,Narrows
+3743,7/25/2019,Fyke Net,Huletts Landing,Rock Bass,196,158,North
+3603,7/25/2019,Fyke Net,Paradise Bay,Rock Bass,204,159,Narrows
+254,6/9/2015,Seine,DFWI,Largemouth Bass,214,159,South
+1107,6/16/2016,Fyke Net,Basin Bay,Rock Bass,95,160,South
+2135,7/22/2016,Gill Net,Dome Island,Pumpkinseed,104,160,South
+280,6/9/2015,Seine,DFWI,Pumpkinseed,165,160,South
+268,6/9/2015,Seine,DFWI,Pumpkinseed,170,160,South
+247,6/9/2015,Seine,DFWI,Longear Sunfish,175,160,South
+2285,6/15/2017,E-Fishing,NW Bay Delta,Pumpkinseed,184,160,South
+1132,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,185,160,South
+1195,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,185,160,South
+2130,7/22/2016,Gill Net,Dome Island,Pumpkinseed,185,160,South
+279,6/9/2015,Seine,DFWI,Pumpkinseed,187,160,South
+1174,6/16/2016,Fyke Net,Finkle Brook,Rock Bass,188,160,South
+1124,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,190,160,South
+1210,6/16/2016,Fyke Net,Huddle Bay,Rock Bass,190,160,South
+1098,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,194,160,South
+2212,5/25/2017,Fyke Net,Finkle Brook Delta,Rock Bass,194,160,South
+1765,6/16/2016,Fyke Net,Log Bay,Pumpkinseed,195,160,South
+1777,6/16/2016,Fyke Net,Log Bay,Rock Bass,195,160,South
+1114,6/16/2016,Fyke Net,Basin Bay,Rock Bass,196,160,South
+293,6/9/2015,Seine,DFWI,Yellow Perch,198,160,South
+2202,5/25/2017,Fyke Net,Finkle Brook Delta,Pumpkinseed,198,160,South
+1113,6/16/2016,Fyke Net,Basin Bay,Rock Bass,200,160,South
+2181,5/25/2017,Fyke Net,NW Bay Delta,Pumpkinseed,200,160,South
+2208,5/25/2017,Fyke Net,Finkle Brook Delta,Rock Bass,200,160,South
+1857,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,236,160,Narrows
+1927,7/21/2016,Fyke Net,Hague Delta,Smallmouth Bass,257.2,160,North
+1926,7/21/2016,Fyke Net,Hague Delta,Smallmouth Bass,260.4,160,North
+3001,6/27/2019,Fyke Net,Northwest Bay,Yellow Bullhead,225,164,South
+2143,7/22/2016,Gill Net,Dome Island,Rock Bass,139,165,South
+2209,5/25/2017,Fyke Net,Finkle Brook Delta,Rock Bass,200,165,South
+253,6/9/2015,Seine,DFWI,Largemouth Bass,222,165,South
+3052,6/28/2019,Fyke Net,English Brook,Yellow Bullhead,225,165,South
+493,7/29/2015,Seine,DFWI,Yellow Perch,235,165,South
+2168,7/22/2016,Gill Net,Dome Island,Yellow Perch,240,165,South
+1764,6/16/2016,Fyke Net,Log Bay,Pumpkinseed,195,167,South
+4059,7/25/2019,Fyke Net,Ticonderoga,Smallmouth Bass,229,168,North
+3554,7/24/2019,Fyke Net,Northwest Bay,Rock Bass,210,169,South
+2167,7/22/2016,Gill Net,Dome Island,Yellow Perch,145,170,South
+2169,7/22/2016,Gill Net,Dome Island,Yellow Perch,157,170,South
+304,6/10/2015,Seine,Shelving Rock,Pumpkinseed,181,170,South
+1084,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,185,170,South
+1097,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,190,170,South
+1094,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,195,170,South
+1196,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,195,170,South
+1783,6/17/2016,Gill Net,French Point,Smallmouth Bass,232,170,Narrows
+2190,5/25/2017,Fyke Net,NW Bay Delta,Yellow Perch,240,170,South
+2174,7/22/2016,Gill Net,Dome Island,Yellow Perch,248,170,South
+2166,7/22/2016,Gill Net,Dome Island,Yellow Perch,259,170,South
+2303,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,293,170,South
+3126,7/2/2019,Fyke Net,Huletts Landing,Smallmouth Bass,230,171,North
+2999,6/27/2019,Fyke Net,Northwest Bay,Yellow Bullhead,126,172,South
+3427,7/24/2019,Fyke Net,Bixby,Pumpkinseed,200,172,South
+4032,7/25/2019,Fyke Net,Hague,Rock Bass,210,173,North
+3451,7/24/2019,Fyke Net,Bixby,Pumpkinseed,191,175,South
+1068,6/15/2016,Gill Net,Tongue Mountain,Yellow Bullhead,207,175,Narrows
+1049,6/15/2016,Gill Net,Tongue Mountain,Largemouth Bass,224,175,Narrows
+3444,7/24/2019,Fyke Net,Bixby,Pumpkinseed,201,176,South
+594,7/30/2015,Gill Net,Sawmill Bay,Largemouth Bass,226,176,South
+595,7/30/2015,Gill Net,Sawmill Bay,Pumpkinseed,201,177,South
+2136,7/22/2016,Gill Net,Dome Island,Pumpkinseed,108,180,South
+2178,7/22/2016,Gill Net,Dome Island,Yellow Perch,154,180,South
+917,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,178,180,South
+1770,6/16/2016,Fyke Net,Log Bay,Pumpkinseed,190,180,South
+1079,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,191,180,South
+1083,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,195,180,South
+1191,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,195,180,South
+2284,6/15/2017,E-Fishing,NW Bay Delta,Pumpkinseed,195,180,South
+269,6/9/2015,Seine,DFWI,Pumpkinseed,196,180,South
+1942,7/22/2016,Fyke Net,Bear Point,Pumpkinseed,196,180,South
+1093,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,197,180,South
+2210,5/25/2017,Fyke Net,Finkle Brook Delta,Rock Bass,200,180,South
+1978,7/22/2016,Fyke Net,Bear Point,Rock Bass,201,180,South
+1101,6/16/2016,Fyke Net,Basin Bay,Rock Bass,202,180,South
+1779,6/16/2016,Fyke Net,Log Bay,Rock Bass,202,180,South
+1103,6/16/2016,Fyke Net,Basin Bay,Rock Bass,205,180,South
+2185,5/25/2017,Fyke Net,NW Bay Delta,Rock Bass,205,180,South
+255,6/9/2015,Seine,DFWI,Largemouth Bass,227,180,South
+2192,5/25/2017,Fyke Net,Finkle Brook Delta,Black Bullhead,237,180,South
+1795,6/17/2016,Gill Net,French Point,Yellow Perch,239,180,Narrows
+1828,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,239,180,Narrows
+2230,5/25/2017,Fyke Net,Finkle Brook Delta,Yellow Perch,240,180,South
+1869,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,248,180,Narrows
+294,6/9/2015,Seine,DFWI,Yellow Perch,263,180,South
+3003,6/27/2019,Fyke Net,Bixby,Pumpkinseed,205,182,South
+856,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,208,183,South
+2127,7/22/2016,Gill Net,Dome Island,Pumpkinseed,196,185,South
+486,7/29/2015,Gill Net,South Dome,Smallmouth Bass,227,185,South
+261,6/9/2015,Seine,DFWI,Largemouth Bass,230,185,South
+258,6/9/2015,Seine,DFWI,Largemouth Bass,231,185,South
+3626,7/25/2019,Fyke Net,Huletts Landing,Yellow Bullhead,225,186,North
+286,6/9/2015,Seine,DFWI,Pumpkinseed,145,190,South
+273,6/9/2015,Seine,DFWI,Pumpkinseed,188,190,South
+291,6/9/2015,Seine,DFWI,Rock Bass,195,190,South
+1077,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,195,190,South
+2180,5/25/2017,Fyke Net,NW Bay Delta,Pumpkinseed,195,190,South
+1873,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,197,190,Narrows
+2126,7/22/2016,Gill Net,Dome Island,Pumpkinseed,198,190,South
+1080,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,200,190,South
+1133,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,200,190,South
+2100,7/22/2016,Fyke Net,Finkle Brook Delta,Rock Bass,206,190,South
+1825,6/17/2016,Gill Net,Red Rock Bay,Yellow Bullhead,218,190,Narrows
+1824,6/17/2016,Gill Net,Red Rock Bay,Yellow Bullhead,232,190,Narrows
+593,7/30/2015,Gill Net,Sawmill Bay,Largemouth Bass,325,190,South
+3466,7/24/2019,Fyke Net,Bixby,Pumpkinseed,199,192,South
+3042,6/28/2019,Fyke Net,English Brook,Rock Bass,224,192,South
+3551,7/24/2019,Fyke Net,Northwest Bay,Rock Bass,215,193,South
+2142,7/22/2016,Gill Net,Dome Island,Pumpkinseed,106,195,South
+4068,7/25/2019,Fyke Net,Ticonderoga,Redbreast Sunfish,197,198,North
+3019,6/27/2019,Fyke Net,Bixby,Pumpkinseed,210,198,South
+1956,7/22/2016,Fyke Net,Bear Point,Redbreast Sunfish,180,200,South
+2201,5/25/2017,Fyke Net,Finkle Brook Delta,Pumpkinseed,184,200,South
+1092,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,185,200,South
+2286,6/15/2017,E-Fishing,NW Bay Delta,Pumpkinseed,198,200,South
+1090,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,200,200,South
+1190,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,201,200,South
+2141,7/22/2016,Gill Net,Dome Island,Pumpkinseed,203,200,South
+1194,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,205,200,South
+2207,5/25/2017,Fyke Net,Finkle Brook Delta,Rock Bass,210,200,South
+3061,6/28/2019,Fyke Net,Harris Bay,Pumpkinseed,212,200,South
+1977,7/22/2016,Fyke Net,Bear Point,Rock Bass,214,200,South
+1102,6/16/2016,Fyke Net,Basin Bay,Rock Bass,220,200,South
+1110,6/16/2016,Fyke Net,Basin Bay,Rock Bass,220,200,South
+1178,6/16/2016,Fyke Net,Finkle Brook,Yellow Bullhead,220,200,South
+2186,5/25/2017,Fyke Net,NW Bay Delta,Yellow Bullhead,235,200,South
+1120,6/16/2016,Fyke Net,Basin Bay,Yellow Perch,240,200,South
+2118,7/22/2016,Fyke Net,NW Bay Brook,Yellow Bullhead,245,200,South
+2305,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,255,200,South
+1885,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,256,200,Narrows
+1785,6/17/2016,Gill Net,French Point,Yellow Perch,273,200,Narrows
+916,6/15/2016,Fyke Net,LG Area 46,Pumpkinseed,198,201,South
+1067,6/15/2016,Gill Net,Tongue Mountain,Yellow Bullhead,230,206,Narrows
+1059,6/15/2016,Gill Net,Tongue Mountain,Yellow Bullhead,235,206,Narrows
+3403,7/24/2019,Fyke Net,Harris Bay,Yellow Bullhead,240,206,South
+1061,6/15/2016,Gill Net,Tongue Mountain,Yellow Bullhead,245,208,Narrows
+1060,6/15/2016,Gill Net,Tongue Mountain,Yellow Bullhead,229,209,Narrows
+2134,7/22/2016,Gill Net,Dome Island,Pumpkinseed,106,210,South
+2121,7/22/2016,Gill Net,Dome Island,Pumpkinseed,200,210,South
+1108,6/16/2016,Fyke Net,Basin Bay,Rock Bass,210,210,South
+1128,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,210,210,South
+1799,6/17/2016,Gill Net,French Point,Yellow Perch,262,210,Narrows
+3596,7/25/2019,Fyke Net,Paradise Bay,Rock Bass,220,215,Narrows
+1769,6/16/2016,Fyke Net,Log Bay,Pumpkinseed,200,220,South
+1071,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,205,220,South
+1076,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,205,220,South
+1072,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,209,220,South
+1125,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,210,220,South
+1130,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,210,220,South
+1134,6/16/2016,Fyke Net,Finkle Brook,Pumpkinseed,210,220,South
+1778,6/16/2016,Fyke Net,Log Bay,Rock Bass,210,220,South
+3002,6/27/2019,Fyke Net,Bixby,Pumpkinseed,210,220,South
+1105,6/16/2016,Fyke Net,Basin Bay,Rock Bass,220,220,South
+1916,7/21/2016,Fyke Net,Hague Delta,Rock Bass,247.7,220,North
+2314,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,250,220,South
+2161,7/22/2016,Gill Net,Dome Island,Yellow Perch,251,220,South
+1804,6/17/2016,Gill Net,French Point,Yellow Perch,277,220,Narrows
+596,7/30/2015,Gill Net,Sawmill Bay,Yellow Perch,256,226,South
+2148,7/22/2016,Gill Net,Dome Island,Smallmouth Bass,175,230,South
+266,6/9/2015,Seine,DFWI,Pumpkinseed,208,230,South
+2211,5/25/2017,Fyke Net,Finkle Brook Delta,Rock Bass,208,230,South
+1082,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,210,230,South
+2122,7/22/2016,Gill Net,Dome Island,Pumpkinseed,214,230,South
+1179,6/16/2016,Fyke Net,Finkle Brook,Yellow Bullhead,235,230,South
+2173,7/22/2016,Gill Net,Dome Island,Yellow Perch,261,230,South
+487,7/29/2015,Gill Net,South Dome,Smallmouth Bass,255,235,South
+1081,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,215,240,South
+1086,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,215,240,South
+2304,6/15/2017,E-Fishing,NW Bay Delta,Yellow Perch,246,240,South
+2189,5/25/2017,Fyke Net,NW Bay Delta,Yellow Perch,265,240,South
+1789,6/17/2016,Gill Net,French Point,Yellow Perch,274,240,Narrows
+2200,5/25/2017,Fyke Net,Finkle Brook Delta,Pumpkinseed,211,242,South
+2158,7/22/2016,Gill Net,Dome Island,Yellow Perch,265,245,South
+2975,6/27/2019,Fyke Net,Northwest Bay,Yellow Bullhead,245,248,South
+2124,7/22/2016,Gill Net,Dome Island,Pumpkinseed,126,250,South
+248,6/9/2015,Seine,DFWI,Largemouth Bass,251,250,South
+605,11/4/2015,Gill Net,Burgess Island,Pumpkinseed,120,252,Narrows
+3005,6/27/2019,Fyke Net,Bixby,Pumpkinseed,220,252,South
+607,11/4/2015,Gill Net,Burgess Island,Pumpkinseed,116,256,Narrows
+3922,7/25/2019,Fyke Net,Hague,Brown Bullhead,264,257,North
+606,11/4/2015,Gill Net,Burgess Island,Pumpkinseed,120,258,Narrows
+2199,5/25/2017,Fyke Net,Finkle Brook Delta,Pumpkinseed,216,260,South
+1189,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,220,260,South
+1070,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,225,260,South
+2187,5/25/2017,Fyke Net,NW Bay Delta,Yellow Bullhead,250,260,South
+251,6/9/2015,Seine,DFWI,Largemouth Bass,258,260,South
+613,11/4/2015,Gill Net,Burgess Island,Rock Bass,130,264,Narrows
+2133,7/22/2016,Gill Net,Dome Island,Pumpkinseed,118,265,South
+537,7/29/2015,Seine,LI Camp,Largemouth Bass,265,265,South
+743,11/5/2015,Gill Net,Dome Island,Rock Bass,135,266,South
+1065,6/15/2016,Gill Net,Tongue Mountain,Yellow Bullhead,239,267,Narrows
+615,11/4/2015,Gill Net,Burgess Island,Rock Bass,128,268,Narrows
+611,11/4/2015,Gill Net,Burgess Island,Rock Bass,138,270,Narrows
+3528,7/24/2019,Fyke Net,Northwest Bay,Rock Bass,245,270,South
+1180,6/16/2016,Fyke Net,Finkle Brook,Yellow Bullhead,250,270,South
+1994,7/22/2016,Fyke Net,Bear Point,Yellow Bullhead,251,270,South
+816,11/5/2015,Gill Net,Perch Island,Rock Bass,139,272,South
+616,11/4/2015,Gill Net,Burgess Island,Rock Bass,140,272,Narrows
+614,11/4/2015,Gill Net,Burgess Island,Rock Bass,145,274,Narrows
+741,11/5/2015,Gill Net,Dome Island,Rock Bass,144,278,South
+610,11/4/2015,Gill Net,Burgess Island,Rock Bass,148,278,Narrows
+2138,7/22/2016,Gill Net,Dome Island,Pumpkinseed,214,280,South
+1091,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,215,280,South
+2287,6/15/2017,E-Fishing,NW Bay Delta,Pumpkinseed,215,280,South
+1078,6/16/2016,Fyke Net,Basin Bay,Pumpkinseed,218,280,South
+2197,5/25/2017,Fyke Net,Finkle Brook Delta,Pumpkinseed,228,280,South
+2205,5/25/2017,Fyke Net,Finkle Brook Delta,Rock Bass,238,280,South
+1996,7/22/2016,Fyke Net,Bear Point,Yellow Bullhead,256,280,South
+2108,7/22/2016,Fyke Net,NW Bay Brook,Brown Bullhead,269,280,South
+1851,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,276,280,Narrows
+1058,6/15/2016,Gill Net,Tongue Mountain,Yellow Bullhead,249,281,Narrows
+850,6/15/2016,Fyke Net,LG Area 46,Brown Bullhead,250,281,South
+739,11/5/2015,Gill Net,Dome Island,Rock Bass,143,282,South
+744,11/5/2015,Gill Net,Dome Island,Rock Bass,148,284,South
+612,11/4/2015,Gill Net,Burgess Island,Rock Bass,154,284,Narrows
+634,11/4/2015,Gill Net,Burgess Island,Yellow Perch,177,284,Narrows
+2137,7/22/2016,Gill Net,Dome Island,Pumpkinseed,231,285,South
+700,11/4/2015,Gill Net,Hague Delta,Pumpkinseed,151,288,North
+617,11/4/2015,Gill Net,Burgess Island,Rock Bass,153,288,Narrows
+2139,7/22/2016,Gill Net,Dome Island,Pumpkinseed,222,290,South
+1192,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,230,290,South
+633,11/4/2015,Gill Net,Burgess Island,Yellow Perch,179,292,Narrows
+701,11/4/2015,Gill Net,Hague Delta,Pumpkinseed,153,294,North
+2196,5/25/2017,Fyke Net,Finkle Brook Delta,Pumpkinseed,212,295,South
+2229,5/25/2017,Fyke Net,Finkle Brook Delta,Yellow Perch,280,295,South
+702,11/4/2015,Gill Net,Hague Delta,Pumpkinseed,151,296,North
+666,11/4/2015,Gill Net,Burgess Island,Yellow Perch,183,296,Narrows
+655,11/4/2015,Gill Net,Burgess Island,Yellow Perch,190,298,Narrows
+745,11/5/2015,Gill Net,Dome Island,Smallmouth Bass,181,300,South
+747,11/5/2015,Gill Net,Dome Island,Yellow Bullhead,183,300,South
+653,11/4/2015,Gill Net,Burgess Island,Yellow Perch,191,300,Narrows
+1200,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,229,300,South
+1847,6/17/2016,Gill Net,Red Rock Bay,Yellow Perch,284,300,Narrows
+657,11/4/2015,Gill Net,Burgess Island,Yellow Perch,185,302,Narrows
+771,11/5/2015,Gill Net,Long Island,Yellow Bullhead,188,302,South
+621,11/4/2015,Gill Net,Burgess Island,Yellow Perch,191,302,Narrows
+662,11/4/2015,Gill Net,Burgess Island,Yellow Perch,182,304,Narrows
+644,11/4/2015,Gill Net,Burgess Island,Yellow Perch,190,306,Narrows
+626,11/4/2015,Gill Net,Burgess Island,Yellow Perch,191,306,Narrows
+651,11/4/2015,Gill Net,Burgess Island,Yellow Perch,193,306,Narrows
+749,11/5/2015,Gill Net,Dome Island,Yellow Bullhead,195,306,South
+699,11/4/2015,Gill Net,Hague Delta,Pumpkinseed,160,308,North
+667,11/4/2015,Gill Net,French Point,Longear Sunfish,165,308,Narrows
+623,11/4/2015,Gill Net,Burgess Island,Yellow Perch,190,308,Narrows
+628,11/4/2015,Gill Net,Burgess Island,Yellow Perch,191,308,Narrows
+643,11/4/2015,Gill Net,Burgess Island,Yellow Perch,194,308,Narrows
+641,11/4/2015,Gill Net,Burgess Island,Yellow Perch,197,308,Narrows
+625,11/4/2015,Gill Net,Burgess Island,Yellow Perch,198,308,Narrows
+703,11/4/2015,Gill Net,Hague Delta,Pumpkinseed,163,310,North
+815,11/5/2015,Gill Net,Perch Island,Rock Bass,168,310,South
+622,11/4/2015,Gill Net,Burgess Island,Yellow Perch,192,310,Narrows
+645,11/4/2015,Gill Net,Burgess Island,Yellow Perch,192,310,Narrows
+646,11/4/2015,Gill Net,Burgess Island,Yellow Perch,198,310,Narrows
+636,11/4/2015,Gill Net,Burgess Island,Yellow Perch,200,310,Narrows
+624,11/4/2015,Gill Net,Burgess Island,Yellow Perch,201,310,Narrows
+654,11/4/2015,Gill Net,Burgess Island,Yellow Perch,201,310,Narrows
+704,11/4/2015,Gill Net,Hague Delta,Pumpkinseed,164,312,North
+627,11/4/2015,Gill Net,Burgess Island,Yellow Perch,193,312,Narrows
+642,11/4/2015,Gill Net,Burgess Island,Yellow Perch,196,312,Narrows
+729,11/4/2015,Gill Net,Hague Delta,Yellow Perch,197,312,North
+635,11/4/2015,Gill Net,Burgess Island,Yellow Perch,200,312,Narrows
+742,11/5/2015,Gill Net,Dome Island,Rock Bass,160,314,South
+638,11/4/2015,Gill Net,Burgess Island,Yellow Perch,199,314,Narrows
+652,11/4/2015,Gill Net,Burgess Island,Yellow Perch,200,314,Narrows
+837,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,204,314,South
+252,6/9/2015,Seine,DFWI,Largemouth Bass,270,315,South
+803,11/5/2015,Gill Net,Perch Island,Longear Sunfish,170,316,South
+831,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,192,316,South
+632,11/4/2015,Gill Net,Burgess Island,Yellow Perch,197,316,Narrows
+723,11/4/2015,Gill Net,Hague Delta,Yellow Perch,201,316,North
+834,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,190,318,South
+629,11/4/2015,Gill Net,Burgess Island,Yellow Perch,197,318,Narrows
+637,11/4/2015,Gill Net,Burgess Island,Yellow Perch,200,318,Narrows
+648,11/4/2015,Gill Net,Burgess Island,Yellow Perch,205,318,Narrows
+639,11/4/2015,Gill Net,Burgess Island,Yellow Perch,206,318,Narrows
+728,11/4/2015,Gill Net,Hague Delta,Yellow Perch,198,320,North
+838,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,198,320,South
+647,11/4/2015,Gill Net,Burgess Island,Yellow Perch,203,320,Narrows
+649,11/4/2015,Gill Net,Burgess Island,Yellow Perch,203,320,Narrows
+660,11/4/2015,Gill Net,Burgess Island,Yellow Perch,205,320,Narrows
+2296,6/15/2017,E-Fishing,NW Bay Delta,Smallmouth Bass,280,320,South
+619,11/4/2015,Gill Net,Burgess Island,Yellow Bullhead,210,322,Narrows
+678,11/4/2015,Gill Net,French Point,Rock Bass,179,324,Narrows
+631,11/4/2015,Gill Net,Burgess Island,Yellow Perch,198,324,Narrows
+748,11/5/2015,Gill Net,Dome Island,Yellow Bullhead,200,324,South
+664,11/4/2015,Gill Net,Burgess Island,Yellow Perch,204,324,Narrows
+721,11/4/2015,Gill Net,Hague Delta,Yellow Perch,205,324,North
+665,11/4/2015,Gill Net,Burgess Island,Yellow Perch,206,324,Narrows
+659,11/4/2015,Gill Net,Burgess Island,Yellow Perch,209,324,Narrows
+757,11/5/2015,Gill Net,Long Island,Rock Bass,170,326,South
+727,11/4/2015,Gill Net,Hague Delta,Yellow Perch,202,326,North
+709,11/4/2015,Gill Net,Hague Delta,Rock Bass,174,328,North
+676,11/4/2015,Gill Net,French Point,Rock Bass,188,328,Narrows
+656,11/4/2015,Gill Net,Burgess Island,Yellow Perch,206,328,Narrows
+698,11/4/2015,Gill Net,Hague Delta,Pumpkinseed,171,330,North
+697,11/4/2015,Gill Net,Hague Delta,Pumpkinseed,172,330,North
+716,11/4/2015,Gill Net,Hague Delta,Yellow Bullhead,203,330,North
+640,11/4/2015,Gill Net,Burgess Island,Yellow Perch,210,330,Narrows
+608,11/4/2015,Gill Net,Burgess Island,Rock Bass,176,334,Narrows
+758,11/5/2015,Gill Net,Long Island,Rock Bass,183,334,South
+827,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,209,336,South
+717,11/4/2015,Gill Net,Hague Delta,Yellow Perch,216,336,North
+677,11/4/2015,Gill Net,French Point,Rock Bass,185,338,Narrows
+706,11/4/2015,Gill Net,Hague Delta,Rock Bass,188,338,North
+833,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,205,338,South
+820,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,210,338,South
+650,11/4/2015,Gill Net,Burgess Island,Yellow Perch,212,338,Narrows
+618,11/4/2015,Gill Net,Burgess Island,Yellow Bullhead,208,340,Narrows
+1193,6/16/2016,Fyke Net,Huddle Bay,Pumpkinseed,225,340,South
+2277,6/15/2017,E-Fishing,NW Bay Delta,Largemouth Bass,285,340,South
+630,11/4/2015,Gill Net,Burgess Island,Yellow Perch,226,346,Narrows
+620,11/4/2015,Gill Net,Burgess Island,Yellow Bullhead,210,348,Narrows
+740,11/5/2015,Gill Net,Dome Island,Rock Bass,190,350,South
+707,11/4/2015,Gill Net,Hague Delta,Rock Bass,191,350,North
+2157,7/22/2016,Gill Net,Dome Island,Yellow Bullhead,295,350,South
+658,11/4/2015,Gill Net,Burgess Island,Yellow Perch,218,354,Narrows
+688,11/4/2015,Gill Net,French Point,Yellow Bullhead,225,356,Narrows
+1995,7/22/2016,Fyke Net,Bear Point,Yellow Bullhead,176,360,South
+719,11/4/2015,Gill Net,Hague Delta,Yellow Perch,228,360,North
+1177,6/16/2016,Fyke Net,Finkle Brook,Yellow Bullhead,280,360,South
+1819,6/17/2016,Gill Net,Red Rock Bay,Largemouth Bass,290,360,Narrows
+746,11/5/2015,Gill Net,Dome Island,Yellow Bullhead,226,362,South
+3038,6/28/2019,Fyke Net,English Brook,Smallmouth Bass,292,365,South
+760,11/5/2015,Gill Net,Long Island,Rock Bass,200,370,South
+603,11/4/2015,Gill Net,Burgess Island,Cisco,232,370,Narrows
+1182,6/16/2016,Fyke Net,Finkle Brook,Yellow Bullhead,265,370,South
+2107,7/22/2016,Fyke Net,Finkle Brook Delta,Smallmouth Bass,300,370,South
+761,11/5/2015,Gill Net,Long Island,Rock Bass,195,372,South
+778,11/5/2015,Gill Net,Long Island,Yellow Bullhead,225,372,South
+683,11/4/2015,Gill Net,French Point,Yellow Bullhead,238,378,Narrows
+759,11/5/2015,Gill Net,Long Island,Rock Bass,201,380,South
+774,11/5/2015,Gill Net,Long Island,Yellow Bullhead,226,380,South
+2297,6/15/2017,E-Fishing,NW Bay Delta,Smallmouth Bass,282,380,South
+762,11/5/2015,Gill Net,Long Island,Smallmouth Bass,235,382,South
+839,11/5/2015,Gill Net,Perch Island,Yellow Perch,235,382,South
+828,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,238,382,South
+661,11/4/2015,Gill Net,Burgess Island,Yellow Perch,236,386,Narrows
+783,11/5/2015,Gill Net,Long Island,Yellow Bullhead,230,390,South
+797,11/5/2015,Gill Net,Long Island,Yellow Bullhead,230,390,South
+823,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,231,392,South
+800,11/5/2015,Gill Net,Long Island,Yellow Bullhead,233,392,South
+685,11/4/2015,Gill Net,French Point,Yellow Bullhead,238,392,Narrows
+802,11/5/2015,Gill Net,Long Island,Yellow Perch,241,392,South
+720,11/4/2015,Gill Net,Hague Delta,Yellow Perch,243,392,North
+1062,6/15/2016,Gill Net,Tongue Mountain,Yellow Bullhead,258,392,Narrows
+668,11/4/2015,Gill Net,French Point,Longear Sunfish,200,396,Narrows
+679,11/4/2015,Gill Net,French Point,Yellow Bullhead,235,396,Narrows
+722,11/4/2015,Gill Net,Hague Delta,Yellow Perch,238,396,North
+687,11/4/2015,Gill Net,French Point,Yellow Bullhead,245,396,Narrows
+708,11/4/2015,Gill Net,Hague Delta,Rock Bass,212,398,North
+777,11/5/2015,Gill Net,Long Island,Yellow Bullhead,236,398,South
+693,11/4/2015,Gill Net,French Point,Yellow Bullhead,245,398,Narrows
+768,11/5/2015,Gill Net,Long Island,Yellow Bullhead,237,400,South
+792,11/5/2015,Gill Net,Long Island,Yellow Bullhead,238,400,South
+686,11/4/2015,Gill Net,French Point,Yellow Bullhead,248,400,Narrows
+695,11/4/2015,Gill Net,French Point,Yellow Bullhead,250,400,Narrows
+2293,6/15/2017,E-Fishing,NW Bay Delta,Rock Bass,306,400,South
+2195,5/25/2017,Fyke Net,Finkle Brook Delta,Largemouth Bass,310,400,South
+705,11/4/2015,Gill Net,Hague Delta,Rock Bass,210,402,North
+836,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,230,402,South
+830,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,240,402,South
+690,11/4/2015,Gill Net,French Point,Yellow Bullhead,244,402,Narrows
+718,11/4/2015,Gill Net,Hague Delta,Yellow Perch,256,402,North
+1050,6/15/2016,Gill Net,Tongue Mountain,Largemouth Bass,290,402,Narrows
+711,11/4/2015,Gill Net,Hague Delta,Yellow Bullhead,225,404,North
+781,11/5/2015,Gill Net,Long Island,Yellow Bullhead,235,404,South
+822,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,248,404,South
+250,6/9/2015,Seine,DFWI,Largemouth Bass,293,405,South
+1051,6/15/2016,Gill Net,Tongue Mountain,Largemouth Bass,299,405,Narrows
+796,11/5/2015,Gill Net,Long Island,Yellow Bullhead,230,406,South
+764,11/5/2015,Gill Net,Long Island,Smallmouth Bass,242,406,South
+684,11/4/2015,Gill Net,French Point,Yellow Bullhead,248,408,Narrows
+675,11/4/2015,Gill Net,French Point,Largemouth Bass,232,410,Narrows
+795,11/5/2015,Gill Net,Long Island,Yellow Bullhead,240,410,South
+773,11/5/2015,Gill Net,Long Island,Yellow Bullhead,242,410,South
+782,11/5/2015,Gill Net,Long Island,Yellow Bullhead,242,410,South
+835,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,245,410,South
+825,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,248,414,South
+609,11/4/2015,Gill Net,Burgess Island,Rock Bass,208,416,Narrows
+819,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,240,416,South
+689,11/4/2015,Gill Net,French Point,Yellow Bullhead,250,416,Narrows
+766,11/5/2015,Gill Net,Long Island,Yellow Bullhead,250,416,South
+1048,6/15/2016,Gill Net,Tongue Mountain,Largemouth Bass,305,418,Narrows
+681,11/4/2015,Gill Net,French Point,Yellow Bullhead,256,420,Narrows
+2106,7/22/2016,Fyke Net,Finkle Brook Delta,Smallmouth Bass,301,420,South
+680,11/4/2015,Gill Net,French Point,Yellow Bullhead,240,422,Narrows
+715,11/4/2015,Gill Net,Hague Delta,Yellow Bullhead,250,422,North
+712,11/4/2015,Gill Net,Hague Delta,Yellow Bullhead,258,424,North
+799,11/5/2015,Gill Net,Long Island,Yellow Bullhead,235,426,South
+714,11/4/2015,Gill Net,Hague Delta,Yellow Bullhead,248,426,North
+692,11/4/2015,Gill Net,French Point,Yellow Bullhead,260,428,Narrows
+713,11/4/2015,Gill Net,Hague Delta,Yellow Bullhead,266,428,North
+691,11/4/2015,Gill Net,French Point,Yellow Bullhead,268,428,Narrows
+1820,6/17/2016,Gill Net,Red Rock Bay,Largemouth Bass,318,430,Narrows
+725,11/4/2015,Gill Net,Hague Delta,Yellow Perch,273,432,North
+787,11/5/2015,Gill Net,Long Island,Yellow Bullhead,240,434,South
+824,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,250,434,South
+694,11/4/2015,Gill Net,French Point,Yellow Bullhead,259,434,Narrows
+832,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,250,438,South
+726,11/4/2015,Gill Net,Hague Delta,Yellow Perch,262,438,North
+1042,6/15/2016,Fyke Net,NW Bay Brook,Largemouth Bass,319,438,South
+769,11/5/2015,Gill Net,Long Island,Yellow Bullhead,245,440,South
+826,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,254,440,South
+829,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,250,442,South
+756,11/5/2015,Gill Net,Long Island,Largemouth Bass,255,444,South
+814,11/5/2015,Gill Net,Perch Island,Largemouth Bass,239,446,South
+1038,6/15/2016,Fyke Net,LG Area 46,Smallmouth Bass,308,448,South
+663,11/4/2015,Gill Net,Burgess Island,Yellow Perch,261,450,Narrows
+682,11/4/2015,Gill Net,French Point,Yellow Bullhead,266,450,Narrows
+1181,6/16/2016,Fyke Net,Finkle Brook,Yellow Bullhead,275,450,South
+1176,6/16/2016,Fyke Net,Finkle Brook,Yellow Bullhead,290,450,South
+784,11/5/2015,Gill Net,Long Island,Yellow Bullhead,260,452,South
+785,11/5/2015,Gill Net,Long Island,Yellow Bullhead,262,456,South
+770,11/5/2015,Gill Net,Long Island,Yellow Bullhead,250,460,South
+793,11/5/2015,Gill Net,Long Island,Yellow Bullhead,270,460,South
+2271,6/15/2017,E-Fishing,NW Bay Delta,Black Bullhead,287,460,South
+1826,6/17/2016,Gill Net,Red Rock Bay,Yellow Bullhead,292,460,Narrows
+798,11/5/2015,Gill Net,Long Island,Yellow Bullhead,255,462,South
+818,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,264,462,South
+765,11/5/2015,Gill Net,Long Island,Yellow Bullhead,268,462,South
+821,11/5/2015,Gill Net,Perch Island,Yellow Bullhead,260,468,South
+790,11/5/2015,Gill Net,Long Island,Yellow Bullhead,262,470,South
+794,11/5/2015,Gill Net,Long Island,Yellow Bullhead,260,472,South
+724,11/4/2015,Gill Net,Hague Delta,Yellow Perch,278,472,North
+763,11/5/2015,Gill Net,Long Island,Smallmouth Bass,260,476,South
+767,11/5/2015,Gill Net,Long Island,Yellow Bullhead,270,500,South
+791,11/5/2015,Gill Net,Long Island,Yellow Bullhead,273,500,South
+776,11/5/2015,Gill Net,Long Island,Yellow Bullhead,288,520,South
+780,11/5/2015,Gill Net,Long Island,Yellow Bullhead,276,526,South
+788,11/5/2015,Gill Net,Long Island,Yellow Bullhead,280,526,South
+710,11/4/2015,Gill Net,Hague Delta,Yellow Bullhead,288,526,North
+789,11/5/2015,Gill Net,Long Island,Yellow Bullhead,280,530,South
+249,6/9/2015,Seine,DFWI,Largemouth Bass,315,530,South
+2298,6/15/2017,E-Fishing,NW Bay Delta,Smallmouth Bass,319,540,South
+2278,6/15/2017,E-Fishing,NW Bay Delta,Largemouth Bass,340,550,South
+779,11/5/2015,Gill Net,Long Island,Yellow Bullhead,298,566,South
+2269,6/15/2017,E-Fishing,NW Bay Delta,Black Bullhead,311,574,South
+817,11/5/2015,Gill Net,Perch Island,Smallmouth Bass,290,580,South
+1069,6/16/2016,Fyke Net,Basin Bay,Brown Bullhead,315,580,South
+2149,7/22/2016,Gill Net,Dome Island,Smallmouth Bass,342,585,South
+801,11/5/2015,Gill Net,Long Island,Yellow Bullhead,300,608,South
+786,11/5/2015,Gill Net,Long Island,Yellow Bullhead,300,612,South
+772,11/5/2015,Gill Net,Long Island,Yellow Bullhead,305,640,South
+1187,6/16/2016,Fyke Net,Huddle Bay,Brown Bullhead,341,660,South
+775,11/5/2015,Gill Net,Long Island,Yellow Bullhead,315,676,South
+1185,6/16/2016,Fyke Net,Huddle Bay,Brown Bullhead,350,690,South
+2267,6/15/2017,E-Fishing,NW Bay Delta,Black Bullhead,347,720,South
+2270,6/15/2017,E-Fishing,NW Bay Delta,Black Bullhead,360,720,South
+2272,6/15/2017,E-Fishing,NW Bay Delta,Chain Pickerel,488,720,South
+696,11/4/2015,Gill Net,Hague Delta,Chain Pickerel,410,776,North
+2268,6/15/2017,E-Fishing,NW Bay Delta,Black Bullhead,368,790,South
+2150,7/22/2016,Gill Net,Dome Island,Smallmouth Bass,387.35,830,South
+1186,6/16/2016,Fyke Net,Huddle Bay,Brown Bullhead,350,860,South
+2151,7/22/2016,Gill Net,Dome Island,Smallmouth Bass,398.4625,1040,South
+735,11/5/2015,Gill Net,Dome Island,Lake Trout,482.6,1170,South
+738,11/5/2015,Gill Net,Dome Island,Lake Trout,469.9,1190,South
+854,6/15/2016,Fyke Net,LG Area 46,Largemouth Bass,422,1220,South
+732,11/5/2015,Gill Net,Dome Island,Lake Trout,495.3,1310,South
+2283,6/15/2017,E-Fishing,NW Bay Delta,Northern Pike,564,1330,South
+807,11/5/2015,Gill Net,Perch Island,Lake Trout,482.6,1390,South
+1041,6/15/2016,Fyke Net,NW Bay Brook,Chain Pickerel,546.1,1420,South
+733,11/5/2015,Gill Net,Dome Island,Lake Trout,514.35,1550,South
+753,11/5/2015,Gill Net,Long Island,Lake Trout,520.7,1600,South
+806,11/5/2015,Gill Net,Perch Island,Lake Trout,546.1,1610,South
+752,11/5/2015,Gill Net,Long Island,Lake Trout,508,1710,South
+754,11/5/2015,Gill Net,Long Island,Lake Trout,539.75,1740,South
+809,11/5/2015,Gill Net,Perch Island,Lake Trout,527.05,1760,South
+2341,6/15/2017,E-Fishing,Tongue Mountain,Largemouth Bass,447,1770,Narrows
+734,11/5/2015,Gill Net,Dome Island,Lake Trout,546.1,1840,South
+736,11/5/2015,Gill Net,Dome Island,Lake Trout,558.8,1870,South
+2276,6/15/2017,E-Fishing,NW Bay Delta,Largemouth Bass,452,1920,South
+2156,7/22/2016,Gill Net,Dome Island,White Sucker,514.35,1920,South
+2194,5/25/2017,Fyke Net,Finkle Brook Delta,Largemouth Bass,445,1928,South
+731,11/5/2015,Gill Net,Dome Island,Lake Trout,546.1,2000,South
+669,11/4/2015,Gill Net,French Point,Lake Trout,565.15,2000,Narrows
+751,11/5/2015,Gill Net,Long Island,Lake Trout,546.1,2070,South
+2179,7/22/2016,Gill Net,Montcalm Pt,Lake Trout,546.1,2080,South
+804,11/5/2015,Gill Net,Perch Island,Lake Trout,546.1,2110,South
+673,11/4/2015,Gill Net,French Point,Lake Trout,558.8,2120,Narrows
+670,11/4/2015,Gill Net,French Point,Lake Trout,565.15,2170,Narrows
+671,11/4/2015,Gill Net,French Point,Lake Trout,590.55,2170,Narrows
+810,11/5/2015,Gill Net,Perch Island,Lake Trout,584.2,2230,South
+2193,5/25/2017,Fyke Net,Finkle Brook Delta,Largemouth Bass,432,2266,South
+811,11/5/2015,Gill Net,Perch Island,Lake Trout,590.55,2370,South
+672,11/4/2015,Gill Net,French Point,Lake Trout,584.2,2380,Narrows
+808,11/5/2015,Gill Net,Perch Island,Lake Trout,622.3,2390,South
+812,11/5/2015,Gill Net,Perch Island,Lake Trout,615.95,2410,South
+674,11/4/2015,Gill Net,French Point,Lake Trout,584.2,2440,Narrows
+737,11/5/2015,Gill Net,Dome Island,Lake Trout,609.6,2600,South
+813,11/5/2015,Gill Net,Perch Island,Lake Trout,584.2,2630,South
+755,11/5/2015,Gill Net,Long Island,Lake Trout,609.6,2780,South
+604,11/4/2015,Gill Net,Burgess Island,Lake Trout,584.2,2930,Narrows
+730,11/5/2015,Gill Net,Dome Island,Lake Trout,635,3100,South
+750,11/5/2015,Gill Net,Long Island,Lake Trout,609.6,3160,South
+805,11/5/2015,Gill Net,Perch Island,Lake Trout,685.8,3620,South
+2120,7/22/2016,Gill Net,Dome Island,Northern Pike,863.6,4360,South
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
