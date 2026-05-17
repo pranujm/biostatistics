@@ -66,7 +66,7 @@ hist_data
 hist_data$counts # get actual values for the graph
 
 
-#write a figure caption and results statement for this graph
+# write a figure caption and results statement for this graph
 
 # Figure Caption:
 
